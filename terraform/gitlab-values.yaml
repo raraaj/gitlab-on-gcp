@@ -1,0 +1,58 @@
+global:
+  edition: ce
+  hosts:
+    domain: 35.187.39.64.nip.io
+    https: false
+  ingress:
+    configureCertmanager: false
+    tls:
+      enabled: false
+  psql:
+    host: "10.22.0.3"
+    port: 5432
+    database: "gitlabhq_gke"
+    username: "gitlab"
+    password:
+      secret: gitlab-postgres-password
+      key: postgresql-password
+  redis:
+    host: "10.147.249.91"
+    port: 6379
+    auth:
+      enabled: false
+
+certmanager-issuer:
+  email: disabled@example.com
+
+postgresql:
+  install: false
+
+redis:
+  install: false
+
+prometheus:
+  install: false
+
+gitlab-runner:
+  install: false
+
+gitlab:
+  webservice:
+    minReplicas: 1
+    maxReplicas: 1
+    resources:
+      requests:
+        cpu: 300m
+        memory: 1Gi
+  sidekiq:
+    minReplicas: 1
+    maxReplicas: 1
+    resources:
+      requests:
+        cpu: 200m
+        memory: 700Mi
+
+registry:
+  hpa:
+    minReplicas: 1
+    maxReplicas: 1

@@ -1,0 +1,14 @@
+gitlabUrl: http://gitlab.35.187.39.64.nip.io/
+runnerToken: "glrt-QVtdJFg-7UkyT4f8xF-fWm86MQp0OjEKdToxCw.01.121fchyf5"
+
+rbac:
+  create: true
+
+runners:
+  config: |
+    [[runners]]
+      [runners.kubernetes]
+        image = "alpine:latest"
+        namespace = "{{.Release.Namespace}}"
+        privileged = true
+        service_account = "kaniko-sa"

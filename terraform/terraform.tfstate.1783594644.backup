@@ -1,0 +1,2797 @@
+{
+  "version": 4,
+  "terraform_version": "1.9.8",
+  "serial": 58,
+  "lineage": "419456f8-9bb1-dea6-b203-9d31ec2abe40",
+  "outputs": {
+    "artifact_registry_url": {
+      "value": "europe-west1-docker.pkg.dev/gitlab-on-gcp-prod/gitlab-docker-repo",
+      "type": "string"
+    },
+    "cloudsql_private_ip": {
+      "value": "10.22.0.3",
+      "type": "string"
+    },
+    "gcs_sa_key": {
+      "value": "ewogICJ0eXBlIjogInNlcnZpY2VfYWNjb3VudCIsCiAgInByb2plY3RfaWQiOiAiZ2l0bGFiLW9uLWdjcC1wcm9kIiwKICAicHJpdmF0ZV9rZXlfaWQiOiAiYTM0NTI4YTQ3NmYxZTEwMzk1ZjcwNTI0ZGM1MTdiYmJmNDczMmJhMSIsCiAgInByaXZhdGVfa2V5IjogIi0tLS0tQkVHSU4gUFJJVkFURSBLRVktLS0tLVxuTUlJRXZBSUJBREFOQmdrcWhraUc5dzBCQVFFRkFBU0NCS1l3Z2dTaUFnRUFBb0lCQVFEbk5MSllyWEJBbHpkK1xuOHp5YmZlaHVrRURDczR4a0V2WUFZSndxVFkwdjJ1eXFnVkQ3aWZ6Rnc1OTQzdWg5U0UyUWxzOXRlK0thRTBhclxuc1UvMXE3T1RzNTZEUFVXTjJiSllGV3lrU05kWElHekRvcWpPZFYzQ2QzSkpPbzM3M3JpMURwdWVDYzNkVkRnalxueHIwN3ZHeVkvbHhMa3Vra3A3c2swTEdkb1p2V2Y2RmdvVVlJMSswN21nQ0F0aDZNNGJxUlNkTmdYM1lkS3ZNTlxuZC9KaHdRL2Y2a09qdTl1M0pLcFdwbnlSL3VlQ3BTTlJvRFdZK293KzE1RVVjdTZlWGVUak1oMUM2OHdlZjNGUFxuOGRGR2hjUGkwVG9lV0laR0NqY3JUTWM1bzNFS0VyZTRqbVA3aWlpY3R0NmJWbmpHMDNSWE16c2JYZzdUK2c1d1xuSGtaOXF3RUZBZ01CQUFFQ2dnRUFBd09qUXNzWnFGZURpMDNBZjdtbnNVbFFLR3pibmhqSGxkbXNsZTFtZ0RZRVxuREtnMkl0NHMzWFA1Q2QyUlNsMmp2dFU0ZnhHMHpDMXR3YUozdnN3dVFZNnl1THpqd2FXclVNRVFXWWNtWVNZQlxuZURIZEZMcGZ5Q1lNNTJFWTJNWXJXK1FlZG5Rd3F1SUVtVmswVi9ZNXREZ2N0WVhyTVA4bE5LV3FSTG81MTN1ZlxuVmt6dUJNQld5V2xJN1dxdjVqK1lCNkxUVzc4QzVaOHhrdU5MZ3U0d3FWZ3JGekRlRjl1MDg3dzAwejhma3NJbFxuWmlXdFYzcHMyTlVrVE5MdEo1T2xaRWdHaCt6UCtZS1k1N0puNnNlOWs2dU1iYVJwSjBseGZVMmxwS0daeXcrMVxuaHNOOGNPOGIxb0M2N3ZkaWl6dDJHZXQvcjZoMDVPRmNnQjhJUURlT0FRS0JnUUQ2czVsMm8vTHRwdTJiMisrQlxuQ040Z0MxS3lyaFRBem5ZYUFzcFpHbHNiL3BsZjZXS3JBRHhrbnpMM3dLNlNZT21NUGozMFhoMzFnWVFMWW1QZlxucGUrM2FOYVRPWVBkb0N3STN3eDgvRVV4cDB0ckZhK0U1K0RWS0pnRGVyQ3lERzkvd0pibEl0UlA0QXMrU0hYQlxuRGdVdXA3U1hpdEh0cUFId0pBb0IzMk40VFFLQmdRRHNGNTRCdFBlWC9EUFhuQVc5MWFuOS9YQjZTdjF6cmZYT1xuMUh3NGZnVC9DN3Zud1Uvdnh5V2g3Y0YrUlJyQTZadHNVamp3bFluTGROSDcvM2xmUFRsa29YdkdkTCt4SjBOWFxuN3ZIb3llQWF6SEdrK0J2eFpnTkhEMjNqcVpvTXNldnBVenFjTkN2Sm9lUzVWKytiSWVtdGlwU3doWHAzVFpJU1xuV094ZHhhWUhtUUtCZ0g1S053YVM5RzlQWmViYjFqelVNTUZIc3ZNYnlveU45T1NKZjFGL2UySVEwVWFGbFJTN1xuVzdEOG1YcEE4REFBN2VXZC9TdTZ0YkRVKzZXWWZPTk8vZ0VRcVBjbFJBNUMvNnZBWU5RZGFPWG9kbytOTHd2dVxubTA0RjB2Mzlza0VmRHBQMmVvMFhESWpvUGdHMEVzMmJ1SFNXT3QwVUswaGpHQWJXd012TXNwa0pBb0dBYjBEMVxuMlhJUTF0TW5EdXhjSEVmcWNtRVN0dDVOcjB5RHIvS2JrdmQzblVSSFNQL2tqbVozQ21hQ3J1RWJxVnFzUGhCRVxuK3NKTkM4NUNBWkV5L2JsWktWMmJlVHFjOW5zOUZkdm9yVDBzV1JTTVhTUDU3dmlXaE03MWhybnVlUnNDdzVIUFxuNWJvRUJHRkE2a0pSQy9hZ0tvSktiU0NKUkYwT2Y0emQzWlo5RmNrQ2dZQUF4TUNBYll4cUY5RXZYd3l3eG1mL1xuZHMxZm9rRjlWazRzVFU5R1lFZnBFbU04L1Blclc0ME8rQU5YMEpid2JWd3JUUDV1R0w3bEFsM2JsblU3WVpFQ1xuS2tuMWVBVlNmRlNWVGQ3U1Q5blNDUjZISC9ieDhXMnoxWW0rTUk2RGh2Mzh0amtTZGx1QTMvbHlsWm5sWDFVY1xuZ1Z0WDlOTlZkM2FEVU1iUFpJNDV3Zz09XG4tLS0tLUVORCBQUklWQVRFIEtFWS0tLS0tXG4iLAogICJjbGllbnRfZW1haWwiOiAiZ2l0bGFiLWdjcy1hY2Nlc3NAZ2l0bGFiLW9uLWdjcC1wcm9kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwKICAiY2xpZW50X2lkIjogIjEwNzg0OTEzNTM2MjA2MjY5MDYwOSIsCiAgImF1dGhfdXJpIjogImh0dHBzOi8vYWNjb3VudHMuZ29vZ2xlLmNvbS9vL29hdXRoMi9hdXRoIiwKICAidG9rZW5fdXJpIjogImh0dHBzOi8vb2F1dGgyLmdvb2dsZWFwaXMuY29tL3Rva2VuIiwKICAiYXV0aF9wcm92aWRlcl94NTA5X2NlcnRfdXJsIjogImh0dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL29hdXRoMi92MS9jZXJ0cyIsCiAgImNsaWVudF94NTA5X2NlcnRfdXJsIjogImh0dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL3JvYm90L3YxL21ldGFkYXRhL3g1MDkvZ2l0bGFiLWdjcy1hY2Nlc3MlNDBnaXRsYWItb24tZ2NwLXByb2QuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLAogICJ1bml2ZXJzZV9kb21haW4iOiAiZ29vZ2xlYXBpcy5jb20iCn0K",
+      "type": "string",
+      "sensitive": true
+    },
+    "gitlab_external_ip": {
+      "value": "34.62.128.187",
+      "type": "string"
+    },
+    "gitlab_lb_static_ip": {
+      "value": "136.69.44.214",
+      "type": "string"
+    },
+    "redis_host": {
+      "value": "10.147.249.91",
+      "type": "string"
+    }
+  },
+  "resources": [
+    {
+      "mode": "managed",
+      "type": "google_artifact_registry_repository",
+      "name": "gitlab_docker_repo",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "cleanup_policies": [],
+            "cleanup_policy_dry_run": false,
+            "create_time": "2026-07-09T02:47:50.208468Z",
+            "description": "Docker images built by GitLab CI",
+            "docker_config": [],
+            "effective_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "format": "DOCKER",
+            "id": "projects/gitlab-on-gcp-prod/locations/europe-west1/repositories/gitlab-docker-repo",
+            "kms_key_name": "",
+            "labels": {},
+            "location": "europe-west1",
+            "maven_config": [],
+            "mode": "STANDARD_REPOSITORY",
+            "name": "gitlab-docker-repo",
+            "project": "gitlab-on-gcp-prod",
+            "remote_repository_config": [],
+            "repository_id": "gitlab-docker-repo",
+            "terraform_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "timeouts": null,
+            "update_time": "2026-07-09T08:14:33.377589Z",
+            "virtual_repository_config": [],
+            "vulnerability_scanning_config": [
+              {
+                "enablement_config": "",
+                "enablement_state": "SCANNING_DISABLED",
+                "enablement_state_reason": "API containerscanning.googleapis.com is not enabled."
+              }
+            ]
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19"
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_compute_address",
+      "name": "gitlab_ip",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "address": "34.62.128.187",
+            "address_type": "EXTERNAL",
+            "creation_timestamp": "2026-07-06T07:09:14.483-07:00",
+            "description": "",
+            "effective_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "id": "projects/gitlab-on-gcp-prod/regions/europe-west1/addresses/gitlab-static-ip",
+            "ip_version": "",
+            "ipv6_endpoint_type": "",
+            "label_fingerprint": "vezUS-42LLM=",
+            "labels": {},
+            "name": "gitlab-static-ip",
+            "network": "",
+            "network_tier": "PREMIUM",
+            "prefix_length": 0,
+            "project": "gitlab-on-gcp-prod",
+            "purpose": "",
+            "region": "europe-west1",
+            "self_link": "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/regions/europe-west1/addresses/gitlab-static-ip",
+            "subnetwork": "",
+            "terraform_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "timeouts": null,
+            "users": [
+              "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/zones/europe-west1-b/instances/gitlab-server"
+            ]
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19"
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_compute_firewall",
+      "name": "allow_internal",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 1,
+          "attributes": {
+            "allow": [
+              {
+                "ports": [
+                  "0-65535"
+                ],
+                "protocol": "tcp"
+              },
+              {
+                "ports": [
+                  "0-65535"
+                ],
+                "protocol": "udp"
+              },
+              {
+                "ports": [],
+                "protocol": "icmp"
+              }
+            ],
+            "creation_timestamp": "2026-07-06T03:48:20.647-07:00",
+            "deny": [],
+            "description": "",
+            "destination_ranges": [],
+            "direction": "INGRESS",
+            "disabled": false,
+            "enable_logging": null,
+            "id": "projects/gitlab-on-gcp-prod/global/firewalls/allow-internal",
+            "log_config": [],
+            "name": "allow-internal",
+            "network": "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/global/networks/gitlab-vpc",
+            "params": [],
+            "priority": 1000,
+            "project": "gitlab-on-gcp-prod",
+            "self_link": "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/global/firewalls/allow-internal",
+            "source_ranges": [
+              "10.0.0.0/8"
+            ],
+            "source_service_accounts": [],
+            "source_tags": [],
+            "target_service_accounts": [],
+            "target_tags": [],
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH0sInNjaGVtYV92ZXJzaW9uIjoiMSJ9",
+          "dependencies": [
+            "google_compute_network.vpc"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_compute_firewall",
+      "name": "allow_ssh",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 1,
+          "attributes": {
+            "allow": [
+              {
+                "ports": [
+                  "22"
+                ],
+                "protocol": "tcp"
+              }
+            ],
+            "creation_timestamp": "2026-07-06T03:48:20.854-07:00",
+            "deny": [],
+            "description": "",
+            "destination_ranges": [],
+            "direction": "INGRESS",
+            "disabled": false,
+            "enable_logging": null,
+            "id": "projects/gitlab-on-gcp-prod/global/firewalls/allow-ssh",
+            "log_config": [],
+            "name": "allow-ssh",
+            "network": "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/global/networks/gitlab-vpc",
+            "params": [],
+            "priority": 1000,
+            "project": "gitlab-on-gcp-prod",
+            "self_link": "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/global/firewalls/allow-ssh",
+            "source_ranges": [
+              "0.0.0.0/0"
+            ],
+            "source_service_accounts": [],
+            "source_tags": [],
+            "target_service_accounts": [],
+            "target_tags": [
+              "gitlab"
+            ],
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH0sInNjaGVtYV92ZXJzaW9uIjoiMSJ9",
+          "dependencies": [
+            "google_compute_network.vpc"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_compute_firewall",
+      "name": "allow_web",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 1,
+          "attributes": {
+            "allow": [
+              {
+                "ports": [
+                  "80",
+                  "443"
+                ],
+                "protocol": "tcp"
+              }
+            ],
+            "creation_timestamp": "2026-07-06T03:48:19.525-07:00",
+            "deny": [],
+            "description": "",
+            "destination_ranges": [],
+            "direction": "INGRESS",
+            "disabled": false,
+            "enable_logging": null,
+            "id": "projects/gitlab-on-gcp-prod/global/firewalls/allow-web",
+            "log_config": [],
+            "name": "allow-web",
+            "network": "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/global/networks/gitlab-vpc",
+            "params": [],
+            "priority": 1000,
+            "project": "gitlab-on-gcp-prod",
+            "self_link": "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/global/firewalls/allow-web",
+            "source_ranges": [
+              "0.0.0.0/0"
+            ],
+            "source_service_accounts": [],
+            "source_tags": [],
+            "target_service_accounts": [],
+            "target_tags": [
+              "gitlab"
+            ],
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH0sInNjaGVtYV92ZXJzaW9uIjoiMSJ9",
+          "dependencies": [
+            "google_compute_network.vpc"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_compute_global_address",
+      "name": "gitlab_lb_ip",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "address": "136.69.44.214",
+            "address_type": "EXTERNAL",
+            "creation_timestamp": "2026-07-09T03:52:52.602-07:00",
+            "description": "",
+            "effective_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "id": "projects/gitlab-on-gcp-prod/global/addresses/gitlab-lb-ip",
+            "ip_version": "",
+            "label_fingerprint": "vezUS-42LLM=",
+            "labels": {},
+            "name": "gitlab-lb-ip",
+            "network": "",
+            "prefix_length": 0,
+            "project": "gitlab-on-gcp-prod",
+            "purpose": "",
+            "self_link": "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/global/addresses/gitlab-lb-ip",
+            "terraform_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19"
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_compute_global_address",
+      "name": "private_ip_range",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "address": "10.22.0.0",
+            "address_type": "INTERNAL",
+            "creation_timestamp": "2026-07-07T02:39:52.863-07:00",
+            "description": "",
+            "effective_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "id": "projects/gitlab-on-gcp-prod/global/addresses/gitlab-private-ip-range",
+            "ip_version": "",
+            "label_fingerprint": "vezUS-42LLM=",
+            "labels": {},
+            "name": "gitlab-private-ip-range",
+            "network": "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/global/networks/gitlab-vpc",
+            "prefix_length": 16,
+            "project": "gitlab-on-gcp-prod",
+            "purpose": "VPC_PEERING",
+            "self_link": "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/global/addresses/gitlab-private-ip-range",
+            "terraform_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "google_compute_network.vpc"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_compute_instance",
+      "name": "gitlab_vm",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 6,
+          "attributes": {
+            "advanced_machine_features": [],
+            "allow_stopping_for_update": null,
+            "attached_disk": [],
+            "boot_disk": [
+              {
+                "auto_delete": true,
+                "device_name": "persistent-disk-0",
+                "disk_encryption_key_raw": "",
+                "disk_encryption_key_rsa": "",
+                "disk_encryption_key_sha256": "",
+                "disk_encryption_service_account": "",
+                "force_attach": false,
+                "guest_os_features": [
+                  "VIRTIO_SCSI_MULTIQUEUE",
+                  "SEV_CAPABLE",
+                  "SEV_SNP_CAPABLE",
+                  "SEV_LIVE_MIGRATABLE",
+                  "SEV_LIVE_MIGRATABLE_V2",
+                  "IDPF",
+                  "TDX_CAPABLE",
+                  "UEFI_COMPATIBLE",
+                  "GVNIC"
+                ],
+                "initialize_params": [
+                  {
+                    "architecture": "X86_64",
+                    "enable_confidential_compute": false,
+                    "image": "https://www.googleapis.com/compute/v1/projects/ubuntu-os-cloud/global/images/ubuntu-2204-jammy-v20260702",
+                    "labels": {},
+                    "provisioned_iops": 0,
+                    "provisioned_throughput": 0,
+                    "resource_manager_tags": {},
+                    "resource_policies": [],
+                    "size": 60,
+                    "snapshot": "",
+                    "source_image_encryption_key": [],
+                    "source_snapshot_encryption_key": [],
+                    "storage_pool": "",
+                    "type": "pd-balanced"
+                  }
+                ],
+                "interface": "",
+                "kms_key_self_link": "",
+                "mode": "READ_WRITE",
+                "source": "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/zones/europe-west1-b/disks/gitlab-server"
+              }
+            ],
+            "can_ip_forward": false,
+            "confidential_instance_config": [],
+            "cpu_platform": "Intel Broadwell",
+            "creation_timestamp": "2026-07-06T04:12:12.938-07:00",
+            "current_status": "RUNNING",
+            "deletion_protection": false,
+            "description": "",
+            "desired_status": null,
+            "effective_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "enable_display": false,
+            "guest_accelerator": [],
+            "hostname": "",
+            "id": "projects/gitlab-on-gcp-prod/zones/europe-west1-b/instances/gitlab-server",
+            "instance_encryption_key": [],
+            "instance_id": "1968554883986895715",
+            "key_revocation_action_type": "",
+            "label_fingerprint": "vezUS-42LLM=",
+            "labels": {},
+            "machine_type": "e2-standard-2",
+            "metadata": {},
+            "metadata_fingerprint": "uq2AXqlkTiM=",
+            "metadata_startup_script": null,
+            "min_cpu_platform": "",
+            "name": "gitlab-server",
+            "network_interface": [
+              {
+                "access_config": [
+                  {
+                    "nat_ip": "34.62.128.187",
+                    "network_tier": "PREMIUM",
+                    "public_ptr_domain_name": ""
+                  }
+                ],
+                "alias_ip_range": [],
+                "internal_ipv6_prefix_length": 0,
+                "ipv6_access_config": [],
+                "ipv6_access_type": "",
+                "ipv6_address": "",
+                "name": "nic0",
+                "network": "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/global/networks/gitlab-vpc",
+                "network_attachment": "",
+                "network_ip": "10.10.0.2",
+                "nic_type": "",
+                "queue_count": 0,
+                "stack_type": "IPV4_ONLY",
+                "subnetwork": "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/regions/europe-west1/subnetworks/subnet-prod",
+                "subnetwork_project": "gitlab-on-gcp-prod"
+              }
+            ],
+            "network_performance_config": [],
+            "params": [],
+            "project": "gitlab-on-gcp-prod",
+            "reservation_affinity": [],
+            "resource_policies": [],
+            "scheduling": [
+              {
+                "automatic_restart": true,
+                "availability_domain": 0,
+                "instance_termination_action": "",
+                "local_ssd_recovery_timeout": [],
+                "max_run_duration": [],
+                "min_node_cpus": 0,
+                "node_affinities": [],
+                "on_host_maintenance": "MIGRATE",
+                "on_instance_stop_action": [],
+                "preemptible": false,
+                "provisioning_model": "STANDARD",
+                "termination_time": ""
+              }
+            ],
+            "scratch_disk": [],
+            "self_link": "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/zones/europe-west1-b/instances/gitlab-server",
+            "service_account": [],
+            "shielded_instance_config": [
+              {
+                "enable_integrity_monitoring": true,
+                "enable_secure_boot": false,
+                "enable_vtpm": true
+              }
+            ],
+            "tags": [
+              "gitlab"
+            ],
+            "tags_fingerprint": "TK78cUpPpuI=",
+            "terraform_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "timeouts": null,
+            "zone": "europe-west1-b"
+          },
+          "sensitive_attributes": [
+            [
+              {
+                "type": "get_attr",
+                "value": "boot_disk"
+              },
+              {
+                "type": "index",
+                "value": {
+                  "value": 0,
+                  "type": "number"
+                }
+              },
+              {
+                "type": "get_attr",
+                "value": "disk_encryption_key_raw"
+              }
+            ],
+            [
+              {
+                "type": "get_attr",
+                "value": "boot_disk"
+              },
+              {
+                "type": "index",
+                "value": {
+                  "value": 0,
+                  "type": "number"
+                }
+              },
+              {
+                "type": "get_attr",
+                "value": "disk_encryption_key_rsa"
+              }
+            ]
+          ],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH0sInNjaGVtYV92ZXJzaW9uIjoiNiJ9",
+          "dependencies": [
+            "google_compute_address.gitlab_ip",
+            "google_compute_network.vpc",
+            "google_compute_subnetwork.subnet_prod"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_compute_network",
+      "name": "vpc",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "auto_create_subnetworks": false,
+            "bgp_always_compare_med": false,
+            "bgp_best_path_selection_mode": "LEGACY",
+            "bgp_inter_region_cost": "",
+            "delete_default_routes_on_create": false,
+            "description": "",
+            "enable_ula_internal_ipv6": false,
+            "gateway_ipv4": "",
+            "id": "projects/gitlab-on-gcp-prod/global/networks/gitlab-vpc",
+            "internal_ipv6_range": "",
+            "mtu": 0,
+            "name": "gitlab-vpc",
+            "network_firewall_policy_enforcement_order": "AFTER_CLASSIC_FIREWALL",
+            "network_id": "3235450930705348872",
+            "network_profile": "",
+            "numeric_id": "3235450930705348872",
+            "params": [],
+            "project": "gitlab-on-gcp-prod",
+            "routing_mode": "REGIONAL",
+            "self_link": "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/global/networks/gitlab-vpc",
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19"
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_compute_security_policy",
+      "name": "gitlab_armor_policy",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "status": "tainted",
+          "schema_version": 0,
+          "attributes": {
+            "adaptive_protection_config": [],
+            "advanced_options_config": null,
+            "description": null,
+            "fingerprint": null,
+            "id": "projects/gitlab-on-gcp-prod/global/securityPolicies/gitlab-armor-policy",
+            "name": "gitlab-armor-policy",
+            "project": "gitlab-on-gcp-prod",
+            "recaptcha_options_config": [],
+            "rule": [
+              {
+                "action": "allow",
+                "description": "Default allow all - lab mode",
+                "header_action": [],
+                "match": [
+                  {
+                    "config": [
+                      {
+                        "src_ip_ranges": [
+                          "0.0.0.0/0"
+                        ]
+                      }
+                    ],
+                    "expr": [],
+                    "expr_options": [],
+                    "versioned_expr": "SRC_IPS_V1"
+                  }
+                ],
+                "preconfigured_waf_config": [],
+                "preview": false,
+                "priority": 1000,
+                "rate_limit_options": [],
+                "redirect_options": []
+              },
+              {
+                "action": "deny(403)",
+                "description": "Default deny rule",
+                "header_action": [],
+                "match": [
+                  {
+                    "config": [
+                      {
+                        "src_ip_ranges": [
+                          "*"
+                        ]
+                      }
+                    ],
+                    "expr": [],
+                    "expr_options": [],
+                    "versioned_expr": "SRC_IPS_V1"
+                  }
+                ],
+                "preconfigured_waf_config": [],
+                "preview": false,
+                "priority": 2147483647,
+                "rate_limit_options": [],
+                "redirect_options": []
+              }
+            ],
+            "self_link": null,
+            "timeouts": null,
+            "type": null
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxODAwMDAwMDAwMDAwLCJkZWxldGUiOjE4MDAwMDAwMDAwMDAsInVwZGF0ZSI6MTgwMDAwMDAwMDAwMH19"
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_compute_subnetwork",
+      "name": "subnet_dr",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "creation_timestamp": "2026-07-06T03:48:24.655-07:00",
+            "description": "",
+            "enable_flow_logs": false,
+            "external_ipv6_prefix": "",
+            "fingerprint": null,
+            "gateway_address": "10.20.0.1",
+            "id": "projects/gitlab-on-gcp-prod/regions/asia-south1/subnetworks/subnet-dr",
+            "internal_ipv6_prefix": "",
+            "ip_cidr_range": "10.20.0.0/24",
+            "ip_collection": null,
+            "ipv6_access_type": "",
+            "ipv6_cidr_range": "",
+            "ipv6_gce_endpoint": "",
+            "log_config": [],
+            "name": "subnet-dr",
+            "network": "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/global/networks/gitlab-vpc",
+            "params": [],
+            "private_ip_google_access": false,
+            "private_ipv6_google_access": "DISABLE_GOOGLE_ACCESS",
+            "project": "gitlab-on-gcp-prod",
+            "purpose": "PRIVATE",
+            "region": "asia-south1",
+            "reserved_internal_range": "",
+            "role": "",
+            "secondary_ip_range": [],
+            "self_link": "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/regions/asia-south1/subnetworks/subnet-dr",
+            "send_secondary_ip_range_if_empty": null,
+            "stack_type": "IPV4_ONLY",
+            "state": "",
+            "subnetwork_id": 3632756841767123223,
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "google_compute_network.vpc"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_compute_subnetwork",
+      "name": "subnet_prod",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "creation_timestamp": "2026-07-06T03:48:22.939-07:00",
+            "description": "",
+            "enable_flow_logs": false,
+            "external_ipv6_prefix": "",
+            "fingerprint": null,
+            "gateway_address": "10.10.0.1",
+            "id": "projects/gitlab-on-gcp-prod/regions/europe-west1/subnetworks/subnet-prod",
+            "internal_ipv6_prefix": "",
+            "ip_cidr_range": "10.10.0.0/24",
+            "ip_collection": null,
+            "ipv6_access_type": "",
+            "ipv6_cidr_range": "",
+            "ipv6_gce_endpoint": "",
+            "log_config": [],
+            "name": "subnet-prod",
+            "network": "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/global/networks/gitlab-vpc",
+            "params": [],
+            "private_ip_google_access": true,
+            "private_ipv6_google_access": "DISABLE_GOOGLE_ACCESS",
+            "project": "gitlab-on-gcp-prod",
+            "purpose": "PRIVATE",
+            "region": "europe-west1",
+            "reserved_internal_range": "",
+            "role": "",
+            "secondary_ip_range": [
+              {
+                "ip_cidr_range": "10.25.0.0/17",
+                "range_name": "gke-gitlab-gke-cluster-pods-cb9952ea",
+                "reserved_internal_range": ""
+              }
+            ],
+            "self_link": "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/regions/europe-west1/subnetworks/subnet-prod",
+            "send_secondary_ip_range_if_empty": null,
+            "stack_type": "IPV4_ONLY",
+            "state": "",
+            "subnetwork_id": 1472367310963882265,
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "google_compute_network.vpc"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_container_cluster",
+      "name": "gitlab_gke",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 2,
+          "attributes": {
+            "addons_config": [
+              {
+                "cloudrun_config": [
+                  {
+                    "disabled": true,
+                    "load_balancer_type": ""
+                  }
+                ],
+                "config_connector_config": [
+                  {
+                    "enabled": false
+                  }
+                ],
+                "dns_cache_config": [
+                  {
+                    "enabled": true
+                  }
+                ],
+                "gce_persistent_disk_csi_driver_config": [
+                  {
+                    "enabled": true
+                  }
+                ],
+                "gcp_filestore_csi_driver_config": [
+                  {
+                    "enabled": false
+                  }
+                ],
+                "gcs_fuse_csi_driver_config": [
+                  {
+                    "enabled": false
+                  }
+                ],
+                "gke_backup_agent_config": [
+                  {
+                    "enabled": false
+                  }
+                ],
+                "horizontal_pod_autoscaling": [],
+                "http_load_balancing": [
+                  {
+                    "disabled": false
+                  }
+                ],
+                "lustre_csi_driver_config": [],
+                "network_policy_config": [
+                  {
+                    "disabled": true
+                  }
+                ],
+                "parallelstore_csi_driver_config": [],
+                "ray_operator_config": [
+                  {
+                    "enabled": false,
+                    "ray_cluster_logging_config": [],
+                    "ray_cluster_monitoring_config": []
+                  }
+                ],
+                "stateful_ha_config": []
+              }
+            ],
+            "allow_net_admin": null,
+            "anonymous_authentication_config": [
+              {
+                "mode": "LIMITED"
+              }
+            ],
+            "authenticator_groups_config": [
+              {
+                "security_group": ""
+              }
+            ],
+            "binary_authorization": [
+              {
+                "enabled": false,
+                "evaluation_mode": "DISABLED"
+              }
+            ],
+            "cluster_autoscaling": [
+              {
+                "auto_provisioning_defaults": [],
+                "auto_provisioning_locations": [],
+                "autoscaling_profile": "BALANCED",
+                "enabled": false,
+                "resource_limits": []
+              }
+            ],
+            "cluster_ipv4_cidr": "10.25.0.0/17",
+            "confidential_nodes": [],
+            "control_plane_endpoints_config": [
+              {
+                "dns_endpoint_config": [
+                  {
+                    "allow_external_traffic": false,
+                    "endpoint": "gke-cb9952ea3e3e45b8ad2dc45894fe53874c41-693910012476.europe-west1-b.gke.goog"
+                  }
+                ],
+                "ip_endpoints_config": [
+                  {
+                    "enabled": true
+                  }
+                ]
+              }
+            ],
+            "cost_management_config": [
+              {
+                "enabled": false
+              }
+            ],
+            "database_encryption": [
+              {
+                "key_name": "",
+                "state": "DECRYPTED"
+              }
+            ],
+            "datapath_provider": "LEGACY_DATAPATH",
+            "default_max_pods_per_node": 110,
+            "default_snat_status": [
+              {
+                "disabled": false
+              }
+            ],
+            "deletion_protection": true,
+            "description": "",
+            "disable_l4_lb_firewall_reconciliation": false,
+            "dns_config": [
+              {
+                "additive_vpc_scope_dns_domain": "",
+                "cluster_dns": "KUBE_DNS",
+                "cluster_dns_domain": "",
+                "cluster_dns_scope": ""
+              }
+            ],
+            "effective_labels": {},
+            "enable_autopilot": false,
+            "enable_cilium_clusterwide_network_policy": false,
+            "enable_fqdn_network_policy": false,
+            "enable_intranode_visibility": true,
+            "enable_k8s_beta_apis": [],
+            "enable_kubernetes_alpha": false,
+            "enable_l4_ilb_subsetting": false,
+            "enable_legacy_abac": false,
+            "enable_multi_networking": false,
+            "enable_shielded_nodes": true,
+            "enable_tpu": false,
+            "endpoint": "34.53.211.191",
+            "enterprise_config": [
+              {
+                "cluster_tier": "STANDARD",
+                "desired_tier": ""
+              }
+            ],
+            "fleet": [],
+            "gateway_api_config": [],
+            "gke_auto_upgrade_config": [],
+            "id": "projects/gitlab-on-gcp-prod/locations/europe-west1-b/clusters/gitlab-gke-cluster",
+            "identity_service_config": [],
+            "in_transit_encryption_config": "",
+            "initial_node_count": 0,
+            "ip_allocation_policy": [
+              {
+                "additional_ip_ranges_config": [],
+                "additional_pod_ranges_config": [],
+                "cluster_ipv4_cidr_block": "10.25.0.0/17",
+                "cluster_secondary_range_name": "gke-gitlab-gke-cluster-pods-cb9952ea",
+                "pod_cidr_overprovision_config": [
+                  {
+                    "disabled": false
+                  }
+                ],
+                "services_ipv4_cidr_block": "34.118.224.0/20",
+                "services_secondary_range_name": "",
+                "stack_type": "IPV4"
+              }
+            ],
+            "label_fingerprint": "a9dc16a7",
+            "location": "europe-west1-b",
+            "logging_config": [
+              {
+                "enable_components": [
+                  "SYSTEM_COMPONENTS",
+                  "WORKLOADS"
+                ]
+              }
+            ],
+            "logging_service": "logging.googleapis.com/kubernetes",
+            "maintenance_policy": [],
+            "master_auth": [
+              {
+                "client_certificate": "",
+                "client_certificate_config": [
+                  {
+                    "issue_client_certificate": false
+                  }
+                ],
+                "client_key": "",
+                "cluster_ca_certificate": "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUVMVENDQXBXZ0F3SUJBZ0lSQUt3OWJ5Yk44dk9sVThVQjJxRFZ2T293RFFZSktvWklodmNOQVFFTEJRQXcKTHpFdE1Dc0dBMVVFQXhNa00yVTBPR1l6TXpFdE5EWTJNeTAwWVRFMExUaGxORGt0TXpNM00yRTJOVEZoT0RjMwpNQ0FYRFRJMk1EY3dPREV4TURjek9Gb1lEekl3TlRZd05qTXdNVEl3TnpNNFdqQXZNUzB3S3dZRFZRUURFeVF6ClpUUTRaak16TVMwME5qWXpMVFJoTVRRdE9HVTBPUzB6TXpjellUWTFNV0U0Tnpjd2dnR2lNQTBHQ1NxR1NJYjMKRFFFQkFRVUFBNElCandBd2dnR0tBb0lCZ1FEUytnRWtZSUpKL1RoN1lubEZqSFNScFc3TnJYTksrVG5pZzB3cQpidkdrZEVIY1Z2dXF1bE1QT2JPSVlhcVgxMTZ1VGJCYVFRUllaMHBvMjRSeGN0YVNRNkRYb2orR1VFSEhYU1ZSClNLTzQzZG8xNVBXdlhCUGF5SndRV1lIYXN3ZzQ0elpSdHFYeFppb3ZnTkhuN3Y2WHNUNmd3T0p4TmJUVjJwRW0KYUpRc3VqVUVYQ3BPNE1mNksrRjVJcUkrUEd3K1FYYllGc3FneXhNbE0vWTlGZHhzQkEzd3puYVRvY3p4VkhTZQpVOHdheno2VTlDSFdGc20xc1JuTUNlaWxUeTE5OHhuUkhtVE5sVVlRTWZCcjFLVTFmdzZUZlY3OEw3QTZMaHhXCkh1bnpmcnZ2NzlrUWhqTjRTNXhGZndyRytRQmh4TS9BWE9BL04yU2hQWXBXREc1bm0ydlNqNWJSa2hVRmZmbSsKcXZNMzZUcGVVWnIyWk02cXV1MXVsUW1aWTNxMk9KRDF5RHovUDZ0SVI0cXpVNVZXLzdqaWVJZjdQWXE4aFV3bQp3ZFJRc2JqNy95WHo3V3BCL0xCWlY3UkE1UEZ3dElTQW0wa0NzV3dUbzVJV3lzazVkdmt1b0htdFhCdTdCNTQ4CnVaZ1BoUW04cWQxd2o4NjF0TTJxMW9LWlg3a0NBd0VBQWFOQ01FQXdEZ1lEVlIwUEFRSC9CQVFEQWdJRU1BOEcKQTFVZEV3RUIvd1FGTUFNQkFmOHdIUVlEVlIwT0JCWUVGSmxIY3lrMjVGenZoSEZMY2dwUUdLQ0ZSeFFBTUEwRwpDU3FHU0liM0RRRUJDd1VBQTRJQmdRQVdwc0tPM2NkaHVGelJPLzFrMVNFQlAzQ3FHQ1JVV2toUEpaUnprTWlhCkdHMEpzc1kvNFB3bjRqeGpqRi9SWTFVbHVnMzJlUEJJNDczUUNFQ3FjMkxUck1odkxNWnFlZW0vQlRHcGRDem4KdGlxU0NHa3g1eE1NbWVhTHdKWTJkcDZ3eDhLRDhrdStoK2lhdU9kVnF2VXdUVDZVUnM2MHQ4QXg1OUc5TTdsSwpDMTZrVFdGSnh5VFRFRGNOb3RmMVlOUXAwdUI2QXorY1h3OFFmT2dEL2xVUTdKdjZmQ3dkbnJXY0tyd2ZMVmFhCkNlMytxTUxDWDNYWDFqVzdpNE9zbFBXT3BvSVdQZWU0U3QzRjh1NmlYb1d0S2taU1BNbU5BVGFRUUhQZEdscXcKRTBsMDVZcVlVamE3YWVTNmtaNFpIRFZiT0M2VUlzcis2R3ltNXQ5MFgrcXZYTmtVblVjYXlja0hRRGkvZEptdgpNaG5zUWxyWFpVNkJBMG54Nk1RN2svN3FHOFF0Q0ZHWUN6cjFUOGZLVzlHZWhSZmVTNUpDWUV3M29YaGY5R3djCjRmL2RCb1JVMGFYN2RpQVRwb3hOSG5XVGNtTDJHT3F2ZUJ2OGJnMDFtVlE5UGwzdzZlVW1JS1U1aytXNzFrQTAKTnNZQnhpbDhySVZKR2JHeG9QZnNTa009Ci0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K"
+              }
+            ],
+            "master_authorized_networks_config": [],
+            "master_version": "1.35.5-gke.1241004",
+            "mesh_certificates": [],
+            "min_master_version": null,
+            "monitoring_config": [
+              {
+                "advanced_datapath_observability_config": [
+                  {
+                    "enable_metrics": false,
+                    "enable_relay": false
+                  }
+                ],
+                "enable_components": [
+                  "SYSTEM_COMPONENTS",
+                  "STORAGE",
+                  "HPA",
+                  "POD",
+                  "DAEMONSET",
+                  "DEPLOYMENT",
+                  "STATEFULSET",
+                  "CADVISOR",
+                  "KUBELET",
+                  "DCGM",
+                  "JOBSET"
+                ],
+                "managed_prometheus": [
+                  {
+                    "auto_monitoring_config": [
+                      {
+                        "scope": "NONE"
+                      }
+                    ],
+                    "enabled": true
+                  }
+                ]
+              }
+            ],
+            "monitoring_service": "monitoring.googleapis.com/kubernetes",
+            "name": "gitlab-gke-cluster",
+            "network": "projects/gitlab-on-gcp-prod/global/networks/gitlab-vpc",
+            "network_performance_config": [],
+            "network_policy": [
+              {
+                "enabled": false,
+                "provider": "PROVIDER_UNSPECIFIED"
+              }
+            ],
+            "networking_mode": "VPC_NATIVE",
+            "node_config": [
+              {
+                "advanced_machine_features": [
+                  {
+                    "enable_nested_virtualization": false,
+                    "performance_monitoring_unit": "",
+                    "threads_per_core": 0
+                  }
+                ],
+                "boot_disk": [
+                  {
+                    "disk_type": "pd-standard",
+                    "provisioned_iops": 0,
+                    "provisioned_throughput": 0,
+                    "size_gb": 50
+                  }
+                ],
+                "boot_disk_kms_key": "",
+                "confidential_nodes": [],
+                "containerd_config": [],
+                "disk_size_gb": 50,
+                "disk_type": "pd-standard",
+                "effective_taints": [],
+                "enable_confidential_storage": false,
+                "ephemeral_storage_local_ssd_config": [
+                  {
+                    "data_cache_count": 0,
+                    "local_ssd_count": 0
+                  }
+                ],
+                "fast_socket": [],
+                "flex_start": false,
+                "gcfs_config": [],
+                "guest_accelerator": [],
+                "gvnic": [],
+                "host_maintenance_policy": [],
+                "image_type": "COS_CONTAINERD",
+                "kubelet_config": [
+                  {
+                    "allowed_unsafe_sysctls": [],
+                    "container_log_max_files": 0,
+                    "container_log_max_size": "",
+                    "cpu_cfs_quota": false,
+                    "cpu_cfs_quota_period": "",
+                    "cpu_manager_policy": "",
+                    "eviction_max_pod_grace_period_seconds": 0,
+                    "eviction_minimum_reclaim": [],
+                    "eviction_soft": [],
+                    "eviction_soft_grace_period": [],
+                    "image_gc_high_threshold_percent": 0,
+                    "image_gc_low_threshold_percent": 0,
+                    "image_maximum_gc_age": "",
+                    "image_minimum_gc_age": "",
+                    "insecure_kubelet_readonly_port_enabled": "FALSE",
+                    "max_parallel_image_pulls": 2,
+                    "pod_pids_limit": 0,
+                    "single_process_oom_kill": false
+                  }
+                ],
+                "labels": {},
+                "linux_node_config": [],
+                "local_nvme_ssd_block_config": [],
+                "local_ssd_count": 0,
+                "local_ssd_encryption_mode": "",
+                "logging_variant": "DEFAULT",
+                "machine_type": "e2-standard-2",
+                "max_run_duration": "",
+                "metadata": {
+                  "disable-legacy-endpoints": "true"
+                },
+                "min_cpu_platform": "",
+                "node_group": "",
+                "oauth_scopes": [
+                  "https://www.googleapis.com/auth/devstorage.read_only",
+                  "https://www.googleapis.com/auth/logging.write",
+                  "https://www.googleapis.com/auth/monitoring",
+                  "https://www.googleapis.com/auth/service.management.readonly",
+                  "https://www.googleapis.com/auth/servicecontrol",
+                  "https://www.googleapis.com/auth/trace.append"
+                ],
+                "preemptible": false,
+                "reservation_affinity": [],
+                "resource_labels": {
+                  "goog-gke-node-pool-provisioning-model": "on-demand"
+                },
+                "resource_manager_tags": {},
+                "secondary_boot_disks": [],
+                "service_account": "default",
+                "shielded_instance_config": [
+                  {
+                    "enable_integrity_monitoring": true,
+                    "enable_secure_boot": false
+                  }
+                ],
+                "sole_tenant_config": [],
+                "spot": false,
+                "storage_pools": [],
+                "tags": [],
+                "taint": [],
+                "windows_node_config": [
+                  {
+                    "osversion": ""
+                  }
+                ],
+                "workload_metadata_config": [
+                  {
+                    "mode": "GKE_METADATA"
+                  }
+                ]
+              }
+            ],
+            "node_locations": [],
+            "node_pool": [
+              {
+                "autoscaling": [],
+                "initial_node_count": 2,
+                "instance_group_urls": [
+                  "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/zones/europe-west1-b/instanceGroupManagers/gke-gitlab-gke-clust-gitlab-node-pool-41cbb020-grp"
+                ],
+                "managed_instance_group_urls": [
+                  "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/zones/europe-west1-b/instanceGroups/gke-gitlab-gke-clust-gitlab-node-pool-41cbb020-grp"
+                ],
+                "management": [
+                  {
+                    "auto_repair": true,
+                    "auto_upgrade": true
+                  }
+                ],
+                "max_pods_per_node": 110,
+                "name": "gitlab-node-pool",
+                "name_prefix": "",
+                "network_config": [
+                  {
+                    "additional_node_network_configs": [],
+                    "additional_pod_network_configs": [],
+                    "create_pod_range": false,
+                    "enable_private_nodes": false,
+                    "network_performance_config": [],
+                    "pod_cidr_overprovision_config": [],
+                    "pod_ipv4_cidr_block": "10.25.0.0/17",
+                    "pod_range": "gke-gitlab-gke-cluster-pods-cb9952ea",
+                    "subnetwork": "projects/gitlab-on-gcp-prod/regions/europe-west1/subnetworks/subnet-prod"
+                  }
+                ],
+                "node_config": [
+                  {
+                    "advanced_machine_features": [
+                      {
+                        "enable_nested_virtualization": false,
+                        "performance_monitoring_unit": "",
+                        "threads_per_core": 0
+                      }
+                    ],
+                    "boot_disk": [
+                      {
+                        "disk_type": "pd-standard",
+                        "provisioned_iops": 0,
+                        "provisioned_throughput": 0,
+                        "size_gb": 50
+                      }
+                    ],
+                    "boot_disk_kms_key": "",
+                    "confidential_nodes": [],
+                    "containerd_config": [],
+                    "disk_size_gb": 50,
+                    "disk_type": "pd-standard",
+                    "effective_taints": [],
+                    "enable_confidential_storage": false,
+                    "ephemeral_storage_local_ssd_config": [
+                      {
+                        "data_cache_count": 0,
+                        "local_ssd_count": 0
+                      }
+                    ],
+                    "fast_socket": [],
+                    "flex_start": false,
+                    "gcfs_config": [],
+                    "guest_accelerator": [],
+                    "gvnic": [],
+                    "host_maintenance_policy": [],
+                    "image_type": "COS_CONTAINERD",
+                    "kubelet_config": [
+                      {
+                        "allowed_unsafe_sysctls": [],
+                        "container_log_max_files": 0,
+                        "container_log_max_size": "",
+                        "cpu_cfs_quota": false,
+                        "cpu_cfs_quota_period": "",
+                        "cpu_manager_policy": "",
+                        "eviction_max_pod_grace_period_seconds": 0,
+                        "eviction_minimum_reclaim": [],
+                        "eviction_soft": [],
+                        "eviction_soft_grace_period": [],
+                        "image_gc_high_threshold_percent": 0,
+                        "image_gc_low_threshold_percent": 0,
+                        "image_maximum_gc_age": "",
+                        "image_minimum_gc_age": "",
+                        "insecure_kubelet_readonly_port_enabled": "FALSE",
+                        "max_parallel_image_pulls": 2,
+                        "pod_pids_limit": 0,
+                        "single_process_oom_kill": false
+                      }
+                    ],
+                    "labels": {},
+                    "linux_node_config": [],
+                    "local_nvme_ssd_block_config": [],
+                    "local_ssd_count": 0,
+                    "local_ssd_encryption_mode": "",
+                    "logging_variant": "DEFAULT",
+                    "machine_type": "e2-standard-2",
+                    "max_run_duration": "",
+                    "metadata": {
+                      "disable-legacy-endpoints": "true"
+                    },
+                    "min_cpu_platform": "",
+                    "node_group": "",
+                    "oauth_scopes": [
+                      "https://www.googleapis.com/auth/devstorage.read_only",
+                      "https://www.googleapis.com/auth/logging.write",
+                      "https://www.googleapis.com/auth/monitoring",
+                      "https://www.googleapis.com/auth/service.management.readonly",
+                      "https://www.googleapis.com/auth/servicecontrol",
+                      "https://www.googleapis.com/auth/trace.append"
+                    ],
+                    "preemptible": false,
+                    "reservation_affinity": [],
+                    "resource_labels": {
+                      "goog-gke-node-pool-provisioning-model": "on-demand"
+                    },
+                    "resource_manager_tags": {},
+                    "secondary_boot_disks": [],
+                    "service_account": "default",
+                    "shielded_instance_config": [
+                      {
+                        "enable_integrity_monitoring": true,
+                        "enable_secure_boot": false
+                      }
+                    ],
+                    "sole_tenant_config": [],
+                    "spot": false,
+                    "storage_pools": [],
+                    "tags": [],
+                    "taint": [],
+                    "windows_node_config": [
+                      {
+                        "osversion": ""
+                      }
+                    ],
+                    "workload_metadata_config": [
+                      {
+                        "mode": "GKE_METADATA"
+                      }
+                    ]
+                  }
+                ],
+                "node_count": 2,
+                "node_locations": [
+                  "europe-west1-b"
+                ],
+                "placement_policy": [
+                  {
+                    "policy_name": "",
+                    "tpu_topology": "",
+                    "type": ""
+                  }
+                ],
+                "queued_provisioning": [
+                  {
+                    "enabled": false
+                  }
+                ],
+                "upgrade_settings": [
+                  {
+                    "blue_green_settings": [],
+                    "max_surge": 1,
+                    "max_unavailable": 0,
+                    "strategy": "SURGE"
+                  }
+                ],
+                "version": "1.35.5-gke.1241004"
+              },
+              {
+                "autoscaling": [
+                  {
+                    "location_policy": "BALANCED",
+                    "max_node_count": 3,
+                    "min_node_count": 0,
+                    "total_max_node_count": 0,
+                    "total_min_node_count": 0
+                  }
+                ],
+                "initial_node_count": 0,
+                "instance_group_urls": [
+                  "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/zones/europe-west1-b/instanceGroupManagers/gke-gitlab-gke-cluster-runner-pool-819c5f92-grp"
+                ],
+                "managed_instance_group_urls": [
+                  "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/zones/europe-west1-b/instanceGroups/gke-gitlab-gke-cluster-runner-pool-819c5f92-grp"
+                ],
+                "management": [
+                  {
+                    "auto_repair": true,
+                    "auto_upgrade": true
+                  }
+                ],
+                "max_pods_per_node": 110,
+                "name": "runner-pool",
+                "name_prefix": "",
+                "network_config": [
+                  {
+                    "additional_node_network_configs": [],
+                    "additional_pod_network_configs": [],
+                    "create_pod_range": false,
+                    "enable_private_nodes": false,
+                    "network_performance_config": [],
+                    "pod_cidr_overprovision_config": [],
+                    "pod_ipv4_cidr_block": "10.25.0.0/17",
+                    "pod_range": "gke-gitlab-gke-cluster-pods-cb9952ea",
+                    "subnetwork": "projects/gitlab-on-gcp-prod/regions/europe-west1/subnetworks/subnet-prod"
+                  }
+                ],
+                "node_config": [
+                  {
+                    "advanced_machine_features": [],
+                    "boot_disk": [
+                      {
+                        "disk_type": "pd-standard",
+                        "provisioned_iops": 0,
+                        "provisioned_throughput": 0,
+                        "size_gb": 30
+                      }
+                    ],
+                    "boot_disk_kms_key": "",
+                    "confidential_nodes": [],
+                    "containerd_config": [],
+                    "disk_size_gb": 30,
+                    "disk_type": "pd-standard",
+                    "effective_taints": [],
+                    "enable_confidential_storage": false,
+                    "ephemeral_storage_local_ssd_config": [],
+                    "fast_socket": [],
+                    "flex_start": false,
+                    "gcfs_config": [],
+                    "guest_accelerator": [],
+                    "gvnic": [],
+                    "host_maintenance_policy": [],
+                    "image_type": "COS_CONTAINERD",
+                    "kubelet_config": [
+                      {
+                        "allowed_unsafe_sysctls": [],
+                        "container_log_max_files": 0,
+                        "container_log_max_size": "",
+                        "cpu_cfs_quota": false,
+                        "cpu_cfs_quota_period": "",
+                        "cpu_manager_policy": "",
+                        "eviction_max_pod_grace_period_seconds": 0,
+                        "eviction_minimum_reclaim": [],
+                        "eviction_soft": [],
+                        "eviction_soft_grace_period": [],
+                        "image_gc_high_threshold_percent": 0,
+                        "image_gc_low_threshold_percent": 0,
+                        "image_maximum_gc_age": "",
+                        "image_minimum_gc_age": "",
+                        "insecure_kubelet_readonly_port_enabled": "FALSE",
+                        "max_parallel_image_pulls": 2,
+                        "pod_pids_limit": 0,
+                        "single_process_oom_kill": false
+                      }
+                    ],
+                    "labels": {},
+                    "linux_node_config": [],
+                    "local_nvme_ssd_block_config": [],
+                    "local_ssd_count": 0,
+                    "local_ssd_encryption_mode": "",
+                    "logging_variant": "DEFAULT",
+                    "machine_type": "e2-standard-2",
+                    "max_run_duration": "",
+                    "metadata": {
+                      "disable-legacy-endpoints": "true"
+                    },
+                    "min_cpu_platform": "",
+                    "node_group": "",
+                    "oauth_scopes": [
+                      "https://www.googleapis.com/auth/devstorage.read_only",
+                      "https://www.googleapis.com/auth/logging.write",
+                      "https://www.googleapis.com/auth/monitoring",
+                      "https://www.googleapis.com/auth/service.management.readonly",
+                      "https://www.googleapis.com/auth/servicecontrol",
+                      "https://www.googleapis.com/auth/trace.append"
+                    ],
+                    "preemptible": false,
+                    "reservation_affinity": [],
+                    "resource_labels": {
+                      "goog-gke-node-pool-provisioning-model": "on-demand"
+                    },
+                    "resource_manager_tags": {},
+                    "secondary_boot_disks": [],
+                    "service_account": "default",
+                    "shielded_instance_config": [
+                      {
+                        "enable_integrity_monitoring": true,
+                        "enable_secure_boot": false
+                      }
+                    ],
+                    "sole_tenant_config": [],
+                    "spot": false,
+                    "storage_pools": [],
+                    "tags": [
+                      "gitlab",
+                      "runner-node"
+                    ],
+                    "taint": [],
+                    "windows_node_config": [
+                      {
+                        "osversion": ""
+                      }
+                    ],
+                    "workload_metadata_config": []
+                  }
+                ],
+                "node_count": 0,
+                "node_locations": [
+                  "europe-west1-b"
+                ],
+                "placement_policy": [],
+                "queued_provisioning": [],
+                "upgrade_settings": [
+                  {
+                    "blue_green_settings": [],
+                    "max_surge": 1,
+                    "max_unavailable": 0,
+                    "strategy": "SURGE"
+                  }
+                ],
+                "version": "1.35.5-gke.1241004"
+              }
+            ],
+            "node_pool_auto_config": [
+              {
+                "linux_node_config": [],
+                "network_tags": [],
+                "node_kubelet_config": [
+                  {
+                    "insecure_kubelet_readonly_port_enabled": "FALSE"
+                  }
+                ],
+                "resource_manager_tags": {}
+              }
+            ],
+            "node_pool_defaults": [
+              {
+                "node_config_defaults": [
+                  {
+                    "containerd_config": [],
+                    "gcfs_config": [
+                      {
+                        "enabled": false
+                      }
+                    ],
+                    "insecure_kubelet_readonly_port_enabled": "FALSE",
+                    "logging_variant": "DEFAULT"
+                  }
+                ]
+              }
+            ],
+            "node_version": "1.35.5-gke.1241004",
+            "notification_config": [
+              {
+                "pubsub": [
+                  {
+                    "enabled": false,
+                    "filter": [],
+                    "topic": ""
+                  }
+                ]
+              }
+            ],
+            "operation": null,
+            "pod_autoscaling": [
+              {
+                "hpa_profile": "PERFORMANCE"
+              }
+            ],
+            "private_cluster_config": [
+              {
+                "enable_private_endpoint": false,
+                "enable_private_nodes": false,
+                "master_global_access_config": [
+                  {
+                    "enabled": false
+                  }
+                ],
+                "master_ipv4_cidr_block": "",
+                "peering_name": "",
+                "private_endpoint": "10.10.0.3",
+                "private_endpoint_subnetwork": "",
+                "public_endpoint": "34.53.211.191"
+              }
+            ],
+            "private_ipv6_google_access": "",
+            "project": "gitlab-on-gcp-prod",
+            "rbac_binding_config": [
+              {
+                "enable_insecure_binding_system_authenticated": true,
+                "enable_insecure_binding_system_unauthenticated": true
+              }
+            ],
+            "release_channel": [
+              {
+                "channel": "REGULAR"
+              }
+            ],
+            "remove_default_node_pool": null,
+            "resource_labels": {},
+            "resource_usage_export_config": [],
+            "secret_manager_config": [
+              {
+                "enabled": false
+              }
+            ],
+            "security_posture_config": [
+              {
+                "mode": "BASIC",
+                "vulnerability_mode": "VULNERABILITY_DISABLED"
+              }
+            ],
+            "self_link": "https://container.googleapis.com/v1/projects/gitlab-on-gcp-prod/zones/europe-west1-b/clusters/gitlab-gke-cluster",
+            "service_external_ips_config": [
+              {
+                "enabled": false
+              }
+            ],
+            "services_ipv4_cidr": "34.118.224.0/20",
+            "subnetwork": "projects/gitlab-on-gcp-prod/regions/europe-west1/subnetworks/subnet-prod",
+            "terraform_labels": {},
+            "timeouts": null,
+            "tpu_ipv4_cidr_block": "",
+            "user_managed_keys_config": [],
+            "vertical_pod_autoscaling": [
+              {
+                "enabled": false
+              }
+            ],
+            "workload_identity_config": [
+              {
+                "workload_pool": "gitlab-on-gcp-prod.svc.id.goog"
+              }
+            ]
+          },
+          "sensitive_attributes": [
+            [
+              {
+                "type": "get_attr",
+                "value": "master_auth"
+              },
+              {
+                "type": "index",
+                "value": {
+                  "value": 0,
+                  "type": "number"
+                }
+              },
+              {
+                "type": "get_attr",
+                "value": "client_key"
+              }
+            ]
+          ],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoyNDAwMDAwMDAwMDAwLCJkZWxldGUiOjI0MDAwMDAwMDAwMDAsInJlYWQiOjI0MDAwMDAwMDAwMDAsInVwZGF0ZSI6MzYwMDAwMDAwMDAwMH0sInNjaGVtYV92ZXJzaW9uIjoiMiJ9",
+          "dependencies": [
+            "google_compute_network.vpc",
+            "google_compute_subnetwork.subnet_prod"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_container_node_pool",
+      "name": "gitlab_nodes",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 1,
+          "attributes": {
+            "autoscaling": [],
+            "cluster": "gitlab-gke-cluster",
+            "id": "projects/gitlab-on-gcp-prod/locations/europe-west1-b/clusters/gitlab-gke-cluster/nodePools/gitlab-node-pool",
+            "initial_node_count": 2,
+            "instance_group_urls": [
+              "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/zones/europe-west1-b/instanceGroupManagers/gke-gitlab-gke-clust-gitlab-node-pool-41cbb020-grp"
+            ],
+            "location": "europe-west1-b",
+            "managed_instance_group_urls": [
+              "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/zones/europe-west1-b/instanceGroups/gke-gitlab-gke-clust-gitlab-node-pool-41cbb020-grp"
+            ],
+            "management": [
+              {
+                "auto_repair": true,
+                "auto_upgrade": true
+              }
+            ],
+            "max_pods_per_node": 110,
+            "name": "gitlab-node-pool",
+            "name_prefix": "",
+            "network_config": [
+              {
+                "additional_node_network_configs": [],
+                "additional_pod_network_configs": [],
+                "create_pod_range": false,
+                "enable_private_nodes": false,
+                "network_performance_config": [],
+                "pod_cidr_overprovision_config": [],
+                "pod_ipv4_cidr_block": "10.25.0.0/17",
+                "pod_range": "gke-gitlab-gke-cluster-pods-cb9952ea",
+                "subnetwork": "projects/gitlab-on-gcp-prod/regions/europe-west1/subnetworks/subnet-prod"
+              }
+            ],
+            "node_config": [
+              {
+                "advanced_machine_features": [
+                  {
+                    "enable_nested_virtualization": false,
+                    "performance_monitoring_unit": "",
+                    "threads_per_core": 0
+                  }
+                ],
+                "boot_disk": [
+                  {
+                    "disk_type": "pd-standard",
+                    "provisioned_iops": 0,
+                    "provisioned_throughput": 0,
+                    "size_gb": 50
+                  }
+                ],
+                "boot_disk_kms_key": "",
+                "confidential_nodes": [],
+                "containerd_config": [],
+                "disk_size_gb": 50,
+                "disk_type": "pd-standard",
+                "effective_taints": [],
+                "enable_confidential_storage": false,
+                "ephemeral_storage_local_ssd_config": [
+                  {
+                    "data_cache_count": 0,
+                    "local_ssd_count": 0
+                  }
+                ],
+                "fast_socket": [],
+                "flex_start": false,
+                "gcfs_config": [],
+                "guest_accelerator": [],
+                "gvnic": [],
+                "host_maintenance_policy": [],
+                "image_type": "COS_CONTAINERD",
+                "kubelet_config": [
+                  {
+                    "allowed_unsafe_sysctls": [],
+                    "container_log_max_files": 0,
+                    "container_log_max_size": "",
+                    "cpu_cfs_quota": false,
+                    "cpu_cfs_quota_period": "",
+                    "cpu_manager_policy": "",
+                    "eviction_max_pod_grace_period_seconds": 0,
+                    "eviction_minimum_reclaim": [],
+                    "eviction_soft": [],
+                    "eviction_soft_grace_period": [],
+                    "image_gc_high_threshold_percent": 0,
+                    "image_gc_low_threshold_percent": 0,
+                    "image_maximum_gc_age": "",
+                    "image_minimum_gc_age": "",
+                    "insecure_kubelet_readonly_port_enabled": "FALSE",
+                    "max_parallel_image_pulls": 2,
+                    "pod_pids_limit": 0,
+                    "single_process_oom_kill": false
+                  }
+                ],
+                "labels": {},
+                "linux_node_config": [],
+                "local_nvme_ssd_block_config": [],
+                "local_ssd_count": 0,
+                "local_ssd_encryption_mode": "",
+                "logging_variant": "DEFAULT",
+                "machine_type": "e2-standard-2",
+                "max_run_duration": "",
+                "metadata": {
+                  "disable-legacy-endpoints": "true"
+                },
+                "min_cpu_platform": "",
+                "node_group": "",
+                "oauth_scopes": [
+                  "https://www.googleapis.com/auth/devstorage.read_only",
+                  "https://www.googleapis.com/auth/logging.write",
+                  "https://www.googleapis.com/auth/monitoring",
+                  "https://www.googleapis.com/auth/service.management.readonly",
+                  "https://www.googleapis.com/auth/servicecontrol",
+                  "https://www.googleapis.com/auth/trace.append"
+                ],
+                "preemptible": false,
+                "reservation_affinity": [],
+                "resource_labels": {
+                  "goog-gke-node-pool-provisioning-model": "on-demand"
+                },
+                "resource_manager_tags": {},
+                "secondary_boot_disks": [],
+                "service_account": "default",
+                "shielded_instance_config": [
+                  {
+                    "enable_integrity_monitoring": true,
+                    "enable_secure_boot": false
+                  }
+                ],
+                "sole_tenant_config": [],
+                "spot": false,
+                "storage_pools": [],
+                "tags": [],
+                "taint": [],
+                "windows_node_config": [
+                  {
+                    "osversion": ""
+                  }
+                ],
+                "workload_metadata_config": [
+                  {
+                    "mode": "GKE_METADATA"
+                  }
+                ]
+              }
+            ],
+            "node_count": 2,
+            "node_locations": [
+              "europe-west1-b"
+            ],
+            "operation": null,
+            "placement_policy": [
+              {
+                "policy_name": "",
+                "tpu_topology": "",
+                "type": ""
+              }
+            ],
+            "project": "gitlab-on-gcp-prod",
+            "queued_provisioning": [
+              {
+                "enabled": false
+              }
+            ],
+            "timeouts": null,
+            "upgrade_settings": [
+              {
+                "blue_green_settings": [],
+                "max_surge": 1,
+                "max_unavailable": 0,
+                "strategy": "SURGE"
+              }
+            ],
+            "version": "1.35.5-gke.1241004"
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxODAwMDAwMDAwMDAwLCJkZWxldGUiOjE4MDAwMDAwMDAwMDAsInVwZGF0ZSI6MTgwMDAwMDAwMDAwMH0sInNjaGVtYV92ZXJzaW9uIjoiMSJ9",
+          "dependencies": [
+            "google_compute_network.vpc",
+            "google_compute_subnetwork.subnet_prod",
+            "google_container_cluster.gitlab_gke"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_container_node_pool",
+      "name": "runner_pool",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 1,
+          "attributes": {
+            "autoscaling": [
+              {
+                "location_policy": "BALANCED",
+                "max_node_count": 3,
+                "min_node_count": 0,
+                "total_max_node_count": 0,
+                "total_min_node_count": 0
+              }
+            ],
+            "cluster": "gitlab-gke-cluster",
+            "id": "projects/gitlab-on-gcp-prod/locations/europe-west1-b/clusters/gitlab-gke-cluster/nodePools/runner-pool",
+            "initial_node_count": 0,
+            "instance_group_urls": [
+              "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/zones/europe-west1-b/instanceGroupManagers/gke-gitlab-gke-cluster-runner-pool-819c5f92-grp"
+            ],
+            "location": "europe-west1-b",
+            "managed_instance_group_urls": [
+              "https://www.googleapis.com/compute/v1/projects/gitlab-on-gcp-prod/zones/europe-west1-b/instanceGroups/gke-gitlab-gke-cluster-runner-pool-819c5f92-grp"
+            ],
+            "management": [
+              {
+                "auto_repair": true,
+                "auto_upgrade": true
+              }
+            ],
+            "max_pods_per_node": 110,
+            "name": "runner-pool",
+            "name_prefix": "",
+            "network_config": [
+              {
+                "additional_node_network_configs": [],
+                "additional_pod_network_configs": [],
+                "create_pod_range": false,
+                "enable_private_nodes": false,
+                "network_performance_config": [],
+                "pod_cidr_overprovision_config": [],
+                "pod_ipv4_cidr_block": "10.25.0.0/17",
+                "pod_range": "gke-gitlab-gke-cluster-pods-cb9952ea",
+                "subnetwork": "projects/gitlab-on-gcp-prod/regions/europe-west1/subnetworks/subnet-prod"
+              }
+            ],
+            "node_config": [
+              {
+                "advanced_machine_features": [],
+                "boot_disk": [
+                  {
+                    "disk_type": "pd-standard",
+                    "provisioned_iops": 0,
+                    "provisioned_throughput": 0,
+                    "size_gb": 30
+                  }
+                ],
+                "boot_disk_kms_key": "",
+                "confidential_nodes": [],
+                "containerd_config": [],
+                "disk_size_gb": 30,
+                "disk_type": "pd-standard",
+                "effective_taints": [],
+                "enable_confidential_storage": false,
+                "ephemeral_storage_local_ssd_config": [],
+                "fast_socket": [],
+                "flex_start": false,
+                "gcfs_config": [],
+                "guest_accelerator": [],
+                "gvnic": [],
+                "host_maintenance_policy": [],
+                "image_type": "COS_CONTAINERD",
+                "kubelet_config": [
+                  {
+                    "allowed_unsafe_sysctls": [],
+                    "container_log_max_files": 0,
+                    "container_log_max_size": "",
+                    "cpu_cfs_quota": false,
+                    "cpu_cfs_quota_period": "",
+                    "cpu_manager_policy": "",
+                    "eviction_max_pod_grace_period_seconds": 0,
+                    "eviction_minimum_reclaim": [],
+                    "eviction_soft": [],
+                    "eviction_soft_grace_period": [],
+                    "image_gc_high_threshold_percent": 0,
+                    "image_gc_low_threshold_percent": 0,
+                    "image_maximum_gc_age": "",
+                    "image_minimum_gc_age": "",
+                    "insecure_kubelet_readonly_port_enabled": "FALSE",
+                    "max_parallel_image_pulls": 2,
+                    "pod_pids_limit": 0,
+                    "single_process_oom_kill": false
+                  }
+                ],
+                "labels": {},
+                "linux_node_config": [],
+                "local_nvme_ssd_block_config": [],
+                "local_ssd_count": 0,
+                "local_ssd_encryption_mode": "",
+                "logging_variant": "DEFAULT",
+                "machine_type": "e2-standard-2",
+                "max_run_duration": "",
+                "metadata": {
+                  "disable-legacy-endpoints": "true"
+                },
+                "min_cpu_platform": "",
+                "node_group": "",
+                "oauth_scopes": [
+                  "https://www.googleapis.com/auth/devstorage.read_only",
+                  "https://www.googleapis.com/auth/logging.write",
+                  "https://www.googleapis.com/auth/monitoring",
+                  "https://www.googleapis.com/auth/service.management.readonly",
+                  "https://www.googleapis.com/auth/servicecontrol",
+                  "https://www.googleapis.com/auth/trace.append"
+                ],
+                "preemptible": false,
+                "reservation_affinity": [],
+                "resource_labels": {
+                  "goog-gke-node-pool-provisioning-model": "on-demand"
+                },
+                "resource_manager_tags": {},
+                "secondary_boot_disks": [],
+                "service_account": "default",
+                "shielded_instance_config": [
+                  {
+                    "enable_integrity_monitoring": true,
+                    "enable_secure_boot": false
+                  }
+                ],
+                "sole_tenant_config": [],
+                "spot": false,
+                "storage_pools": [],
+                "tags": [
+                  "gitlab",
+                  "runner-node"
+                ],
+                "taint": [],
+                "windows_node_config": [
+                  {
+                    "osversion": ""
+                  }
+                ],
+                "workload_metadata_config": []
+              }
+            ],
+            "node_count": 0,
+            "node_locations": [
+              "europe-west1-b"
+            ],
+            "operation": null,
+            "placement_policy": [],
+            "project": "gitlab-on-gcp-prod",
+            "queued_provisioning": [],
+            "timeouts": null,
+            "upgrade_settings": [
+              {
+                "blue_green_settings": [],
+                "max_surge": 1,
+                "max_unavailable": 0,
+                "strategy": "SURGE"
+              }
+            ],
+            "version": "1.35.5-gke.1241004"
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxODAwMDAwMDAwMDAwLCJkZWxldGUiOjE4MDAwMDAwMDAwMDAsInVwZGF0ZSI6MTgwMDAwMDAwMDAwMH0sInNjaGVtYV92ZXJzaW9uIjoiMSJ9",
+          "dependencies": [
+            "google_compute_network.vpc",
+            "google_compute_subnetwork.subnet_prod",
+            "google_container_cluster.gitlab_gke"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_project_iam_member",
+      "name": "gitlab_gcs_admin",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "condition": [],
+            "etag": "BwZWJahufS0=",
+            "id": "gitlab-on-gcp-prod/roles/storage.objectAdmin/serviceAccount:gitlab-gcs-access@gitlab-on-gcp-prod.iam.gserviceaccount.com",
+            "member": "serviceAccount:gitlab-gcs-access@gitlab-on-gcp-prod.iam.gserviceaccount.com",
+            "project": "gitlab-on-gcp-prod",
+            "role": "roles/storage.objectAdmin"
+          },
+          "sensitive_attributes": [],
+          "private": "bnVsbA==",
+          "dependencies": [
+            "google_service_account.gitlab_gcs_sa"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_redis_instance",
+      "name": "gitlab_redis",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "alternative_location_id": "",
+            "auth_enabled": false,
+            "auth_string": "",
+            "authorized_network": "projects/gitlab-on-gcp-prod/global/networks/gitlab-vpc",
+            "connect_mode": "DIRECT_PEERING",
+            "create_time": "2026-07-08T15:37:00.190111582Z",
+            "current_location_id": "europe-west1-c",
+            "customer_managed_key": "",
+            "display_name": "",
+            "effective_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "effective_reserved_ip_range": "10.147.249.88/29",
+            "host": "10.147.249.91",
+            "id": "projects/gitlab-on-gcp-prod/locations/europe-west1/instances/gitlab-redis",
+            "labels": {},
+            "location_id": "europe-west1-c",
+            "maintenance_policy": [],
+            "maintenance_schedule": [],
+            "maintenance_version": "20251007_00_00",
+            "memory_size_gb": 1,
+            "name": "gitlab-redis",
+            "nodes": [
+              {
+                "id": "node-0",
+                "zone": "europe-west1-c"
+              }
+            ],
+            "persistence_config": [
+              {
+                "persistence_mode": "DISABLED",
+                "rdb_next_snapshot_time": "",
+                "rdb_snapshot_period": "",
+                "rdb_snapshot_start_time": ""
+              }
+            ],
+            "persistence_iam_identity": "serviceAccount:service-693910012476@cloud-redis.iam.gserviceaccount.com",
+            "port": 6379,
+            "project": "gitlab-on-gcp-prod",
+            "read_endpoint": "",
+            "read_endpoint_port": 0,
+            "read_replicas_mode": "READ_REPLICAS_DISABLED",
+            "redis_configs": {},
+            "redis_version": "REDIS_7_2",
+            "region": "europe-west1",
+            "replica_count": 0,
+            "reserved_ip_range": null,
+            "secondary_ip_range": "",
+            "server_ca_certs": [],
+            "terraform_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "tier": "BASIC",
+            "timeouts": null,
+            "transit_encryption_mode": "DISABLED"
+          },
+          "sensitive_attributes": [
+            [
+              {
+                "type": "get_attr",
+                "value": "auth_string"
+              }
+            ]
+          ],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "google_compute_global_address.private_ip_range",
+            "google_compute_network.vpc",
+            "google_service_networking_connection.private_vpc_connection"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_service_account",
+      "name": "gitlab_gcs_sa",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "account_id": "gitlab-gcs-access",
+            "create_ignore_already_exists": null,
+            "description": "",
+            "disabled": false,
+            "display_name": "GitLab GCS Access SA",
+            "email": "gitlab-gcs-access@gitlab-on-gcp-prod.iam.gserviceaccount.com",
+            "id": "projects/gitlab-on-gcp-prod/serviceAccounts/gitlab-gcs-access@gitlab-on-gcp-prod.iam.gserviceaccount.com",
+            "member": "serviceAccount:gitlab-gcs-access@gitlab-on-gcp-prod.iam.gserviceaccount.com",
+            "name": "projects/gitlab-on-gcp-prod/serviceAccounts/gitlab-gcs-access@gitlab-on-gcp-prod.iam.gserviceaccount.com",
+            "project": "gitlab-on-gcp-prod",
+            "timeouts": null,
+            "unique_id": "107849135362062690609"
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjozMDAwMDAwMDAwMDB9fQ=="
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_service_account_key",
+      "name": "gitlab_gcs_key",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "id": "projects/gitlab-on-gcp-prod/serviceAccounts/gitlab-gcs-access@gitlab-on-gcp-prod.iam.gserviceaccount.com/keys/a34528a476f1e10395f70524dc517bbbf4732ba1",
+            "keepers": null,
+            "key_algorithm": "KEY_ALG_RSA_2048",
+            "name": "projects/gitlab-on-gcp-prod/serviceAccounts/gitlab-gcs-access@gitlab-on-gcp-prod.iam.gserviceaccount.com/keys/a34528a476f1e10395f70524dc517bbbf4732ba1",
+            "private_key": "ewogICJ0eXBlIjogInNlcnZpY2VfYWNjb3VudCIsCiAgInByb2plY3RfaWQiOiAiZ2l0bGFiLW9uLWdjcC1wcm9kIiwKICAicHJpdmF0ZV9rZXlfaWQiOiAiYTM0NTI4YTQ3NmYxZTEwMzk1ZjcwNTI0ZGM1MTdiYmJmNDczMmJhMSIsCiAgInByaXZhdGVfa2V5IjogIi0tLS0tQkVHSU4gUFJJVkFURSBLRVktLS0tLVxuTUlJRXZBSUJBREFOQmdrcWhraUc5dzBCQVFFRkFBU0NCS1l3Z2dTaUFnRUFBb0lCQVFEbk5MSllyWEJBbHpkK1xuOHp5YmZlaHVrRURDczR4a0V2WUFZSndxVFkwdjJ1eXFnVkQ3aWZ6Rnc1OTQzdWg5U0UyUWxzOXRlK0thRTBhclxuc1UvMXE3T1RzNTZEUFVXTjJiSllGV3lrU05kWElHekRvcWpPZFYzQ2QzSkpPbzM3M3JpMURwdWVDYzNkVkRnalxueHIwN3ZHeVkvbHhMa3Vra3A3c2swTEdkb1p2V2Y2RmdvVVlJMSswN21nQ0F0aDZNNGJxUlNkTmdYM1lkS3ZNTlxuZC9KaHdRL2Y2a09qdTl1M0pLcFdwbnlSL3VlQ3BTTlJvRFdZK293KzE1RVVjdTZlWGVUak1oMUM2OHdlZjNGUFxuOGRGR2hjUGkwVG9lV0laR0NqY3JUTWM1bzNFS0VyZTRqbVA3aWlpY3R0NmJWbmpHMDNSWE16c2JYZzdUK2c1d1xuSGtaOXF3RUZBZ01CQUFFQ2dnRUFBd09qUXNzWnFGZURpMDNBZjdtbnNVbFFLR3pibmhqSGxkbXNsZTFtZ0RZRVxuREtnMkl0NHMzWFA1Q2QyUlNsMmp2dFU0ZnhHMHpDMXR3YUozdnN3dVFZNnl1THpqd2FXclVNRVFXWWNtWVNZQlxuZURIZEZMcGZ5Q1lNNTJFWTJNWXJXK1FlZG5Rd3F1SUVtVmswVi9ZNXREZ2N0WVhyTVA4bE5LV3FSTG81MTN1ZlxuVmt6dUJNQld5V2xJN1dxdjVqK1lCNkxUVzc4QzVaOHhrdU5MZ3U0d3FWZ3JGekRlRjl1MDg3dzAwejhma3NJbFxuWmlXdFYzcHMyTlVrVE5MdEo1T2xaRWdHaCt6UCtZS1k1N0puNnNlOWs2dU1iYVJwSjBseGZVMmxwS0daeXcrMVxuaHNOOGNPOGIxb0M2N3ZkaWl6dDJHZXQvcjZoMDVPRmNnQjhJUURlT0FRS0JnUUQ2czVsMm8vTHRwdTJiMisrQlxuQ040Z0MxS3lyaFRBem5ZYUFzcFpHbHNiL3BsZjZXS3JBRHhrbnpMM3dLNlNZT21NUGozMFhoMzFnWVFMWW1QZlxucGUrM2FOYVRPWVBkb0N3STN3eDgvRVV4cDB0ckZhK0U1K0RWS0pnRGVyQ3lERzkvd0pibEl0UlA0QXMrU0hYQlxuRGdVdXA3U1hpdEh0cUFId0pBb0IzMk40VFFLQmdRRHNGNTRCdFBlWC9EUFhuQVc5MWFuOS9YQjZTdjF6cmZYT1xuMUh3NGZnVC9DN3Zud1Uvdnh5V2g3Y0YrUlJyQTZadHNVamp3bFluTGROSDcvM2xmUFRsa29YdkdkTCt4SjBOWFxuN3ZIb3llQWF6SEdrK0J2eFpnTkhEMjNqcVpvTXNldnBVenFjTkN2Sm9lUzVWKytiSWVtdGlwU3doWHAzVFpJU1xuV094ZHhhWUhtUUtCZ0g1S053YVM5RzlQWmViYjFqelVNTUZIc3ZNYnlveU45T1NKZjFGL2UySVEwVWFGbFJTN1xuVzdEOG1YcEE4REFBN2VXZC9TdTZ0YkRVKzZXWWZPTk8vZ0VRcVBjbFJBNUMvNnZBWU5RZGFPWG9kbytOTHd2dVxubTA0RjB2Mzlza0VmRHBQMmVvMFhESWpvUGdHMEVzMmJ1SFNXT3QwVUswaGpHQWJXd012TXNwa0pBb0dBYjBEMVxuMlhJUTF0TW5EdXhjSEVmcWNtRVN0dDVOcjB5RHIvS2JrdmQzblVSSFNQL2tqbVozQ21hQ3J1RWJxVnFzUGhCRVxuK3NKTkM4NUNBWkV5L2JsWktWMmJlVHFjOW5zOUZkdm9yVDBzV1JTTVhTUDU3dmlXaE03MWhybnVlUnNDdzVIUFxuNWJvRUJHRkE2a0pSQy9hZ0tvSktiU0NKUkYwT2Y0emQzWlo5RmNrQ2dZQUF4TUNBYll4cUY5RXZYd3l3eG1mL1xuZHMxZm9rRjlWazRzVFU5R1lFZnBFbU04L1Blclc0ME8rQU5YMEpid2JWd3JUUDV1R0w3bEFsM2JsblU3WVpFQ1xuS2tuMWVBVlNmRlNWVGQ3U1Q5blNDUjZISC9ieDhXMnoxWW0rTUk2RGh2Mzh0amtTZGx1QTMvbHlsWm5sWDFVY1xuZ1Z0WDlOTlZkM2FEVU1iUFpJNDV3Zz09XG4tLS0tLUVORCBQUklWQVRFIEtFWS0tLS0tXG4iLAogICJjbGllbnRfZW1haWwiOiAiZ2l0bGFiLWdjcy1hY2Nlc3NAZ2l0bGFiLW9uLWdjcC1wcm9kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwKICAiY2xpZW50X2lkIjogIjEwNzg0OTEzNTM2MjA2MjY5MDYwOSIsCiAgImF1dGhfdXJpIjogImh0dHBzOi8vYWNjb3VudHMuZ29vZ2xlLmNvbS9vL29hdXRoMi9hdXRoIiwKICAidG9rZW5fdXJpIjogImh0dHBzOi8vb2F1dGgyLmdvb2dsZWFwaXMuY29tL3Rva2VuIiwKICAiYXV0aF9wcm92aWRlcl94NTA5X2NlcnRfdXJsIjogImh0dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL29hdXRoMi92MS9jZXJ0cyIsCiAgImNsaWVudF94NTA5X2NlcnRfdXJsIjogImh0dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL3JvYm90L3YxL21ldGFkYXRhL3g1MDkvZ2l0bGFiLWdjcy1hY2Nlc3MlNDBnaXRsYWItb24tZ2NwLXByb2QuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLAogICJ1bml2ZXJzZV9kb21haW4iOiAiZ29vZ2xlYXBpcy5jb20iCn0K",
+            "private_key_type": "TYPE_GOOGLE_CREDENTIALS_FILE",
+            "public_key": "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUMvRENDQWVTZ0F3SUJBZ0lJZVMxRHNIbmNaUll3RFFZSktvWklodmNOQVFFRkJRQXdJREVlTUJ3R0ExVUUKQXd3Vk1UQTNPRFE1TVRNMU16WXlNRFl5Tmprd05qQTVNQ0FYRFRJMk1EY3dPREV6TVRrd05Gb1lEems1T1RreApNak14TWpNMU9UVTVXakFnTVI0d0hBWURWUVFEREJVeE1EYzRORGt4TXpVek5qSXdOakkyT1RBMk1Ea3dnZ0VpCk1BMEdDU3FHU0liM0RRRUJBUVVBQTRJQkR3QXdnZ0VLQW9JQkFRRG5OTEpZclhCQWx6ZCs4enliZmVodWtFREMKczR4a0V2WUFZSndxVFkwdjJ1eXFnVkQ3aWZ6Rnc1OTQzdWg5U0UyUWxzOXRlK0thRTBhcnNVLzFxN09UczU2RApQVVdOMmJKWUZXeWtTTmRYSUd6RG9xak9kVjNDZDNKSk9vMzczcmkxRHB1ZUNjM2RWRGdqeHIwN3ZHeVkvbHhMCmt1a2twN3NrMExHZG9adldmNkZnb1VZSTErMDdtZ0NBdGg2TTRicVJTZE5nWDNZZEt2TU5kL0pod1EvZjZrT2oKdTl1M0pLcFdwbnlSL3VlQ3BTTlJvRFdZK293KzE1RVVjdTZlWGVUak1oMUM2OHdlZjNGUDhkRkdoY1BpMFRvZQpXSVpHQ2pjclRNYzVvM0VLRXJlNGptUDdpaWljdHQ2YlZuakcwM1JYTXpzYlhnN1QrZzV3SGtaOXF3RUZBZ01CCkFBR2pPREEyTUF3R0ExVWRFd0VCL3dRQ01BQXdEZ1lEVlIwUEFRSC9CQVFEQWdlQU1CWUdBMVVkSlFFQi93UU0KTUFvR0NDc0dBUVVGQndNQ01BMEdDU3FHU0liM0RRRUJCUVVBQTRJQkFRRGVHdnc0RjRHekgycFp3L0dnN1ZIbworZ0VPd3JmdmpOZmZxeFdnOW4xNEY2anQwcHJtY1RRZDlPbm96S0tKdThDYXVreWVkSll6cjFzQklkZkcwb2VxClk0SEdQRDFTZk5ObUhNeUI3M1lNVDFscndBUWdFQ1pNbG9qVS9nazloYW02akwxajJYZ0FQblJGVVRVdkpMb3AKQkI2TzFrdWNIYkFZZDFxOGhvQk9KZkVZdS85ZnJTaWp6Q3NBS0hiYW01elNGekkzaFM2NFNFMmVMQThlcHpNNQpRT2dQemZ0cGUra1huc2NWK21yYzhWeTlWcGpITVMxY1VzQitmZnVwYkJZOFpJUEdIM1B2dTFqVGtUWkpTWUtzCmQvQ1hRcnBzell3OXpxQndUcTJjdGJnMkNuemVCMWpiS2lPZVVBdXdaeE1hVTdPZnRhYjU0OGZtaFZFRmtqdVQKLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLQo=",
+            "public_key_data": null,
+            "public_key_type": "TYPE_X509_PEM_FILE",
+            "service_account_id": "projects/gitlab-on-gcp-prod/serviceAccounts/gitlab-gcs-access@gitlab-on-gcp-prod.iam.gserviceaccount.com",
+            "valid_after": "2026-07-08T13:19:04Z",
+            "valid_before": "9999-12-31T23:59:59Z"
+          },
+          "sensitive_attributes": [
+            [
+              {
+                "type": "get_attr",
+                "value": "private_key"
+              }
+            ]
+          ],
+          "private": "bnVsbA==",
+          "dependencies": [
+            "google_service_account.gitlab_gcs_sa"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_service_networking_connection",
+      "name": "private_vpc_connection",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "deletion_policy": null,
+            "id": "projects%2Fgitlab-on-gcp-prod%2Fglobal%2Fnetworks%2Fgitlab-vpc:servicenetworking.googleapis.com",
+            "network": "projects/gitlab-on-gcp-prod/global/networks/gitlab-vpc",
+            "peering": "servicenetworking-googleapis-com",
+            "reserved_peering_ranges": [
+              "gitlab-private-ip-range"
+            ],
+            "service": "servicenetworking.googleapis.com",
+            "timeouts": null,
+            "update_on_creation_fail": null
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjo2MDAwMDAwMDAwMDAsImRlbGV0ZSI6NjAwMDAwMDAwMDAwLCJ1cGRhdGUiOjYwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "google_compute_global_address.private_ip_range",
+            "google_compute_network.vpc"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_sql_database",
+      "name": "gitlab_gke_db",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "charset": "UTF8",
+            "collation": "en_US.UTF8",
+            "deletion_policy": "DELETE",
+            "id": "projects/gitlab-on-gcp-prod/instances/gitlab-db/databases/gitlabhq_gke",
+            "instance": "gitlab-db",
+            "name": "gitlabhq_gke",
+            "project": "gitlab-on-gcp-prod",
+            "self_link": "https://sqladmin.googleapis.com/sql/v1beta4/projects/gitlab-on-gcp-prod/instances/gitlab-db/databases/gitlabhq_gke",
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "google_compute_global_address.private_ip_range",
+            "google_compute_network.vpc",
+            "google_service_networking_connection.private_vpc_connection",
+            "google_sql_database_instance.gitlab_db"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_sql_database",
+      "name": "gitlabhq_production",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "charset": "UTF8",
+            "collation": "en_US.UTF8",
+            "deletion_policy": "DELETE",
+            "id": "projects/gitlab-on-gcp-prod/instances/gitlab-db/databases/gitlabhq_production",
+            "instance": "gitlab-db",
+            "name": "gitlabhq_production",
+            "project": "gitlab-on-gcp-prod",
+            "self_link": "https://sqladmin.googleapis.com/sql/v1beta4/projects/gitlab-on-gcp-prod/instances/gitlab-db/databases/gitlabhq_production",
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "google_compute_global_address.private_ip_range",
+            "google_compute_network.vpc",
+            "google_service_networking_connection.private_vpc_connection",
+            "google_sql_database_instance.gitlab_db"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_sql_database_instance",
+      "name": "gitlab_db",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "available_maintenance_versions": [],
+            "clone": [],
+            "connection_name": "gitlab-on-gcp-prod:europe-west1:gitlab-db",
+            "database_version": "POSTGRES_15",
+            "deletion_protection": false,
+            "dns_name": "",
+            "dns_names": [],
+            "encryption_key_name": null,
+            "first_ip_address": "10.22.0.3",
+            "id": "gitlab-db",
+            "instance_type": "CLOUD_SQL_INSTANCE",
+            "ip_address": [
+              {
+                "ip_address": "10.22.0.3",
+                "time_to_retire": "",
+                "type": "PRIVATE"
+              }
+            ],
+            "maintenance_version": "POSTGRES_15_18.R20260319.07_14",
+            "master_instance_name": "",
+            "name": "gitlab-db",
+            "node_count": 0,
+            "private_ip_address": "10.22.0.3",
+            "project": "gitlab-on-gcp-prod",
+            "psc_service_attachment_link": "",
+            "public_ip_address": "",
+            "region": "europe-west1",
+            "replica_configuration": [],
+            "replica_names": [],
+            "replication_cluster": [
+              {
+                "dr_replica": false,
+                "failover_dr_replica_name": "",
+                "psa_write_endpoint": ""
+              }
+            ],
+            "restore_backup_context": [],
+            "root_password": null,
+            "self_link": "https://sqladmin.googleapis.com/sql/v1beta4/projects/gitlab-on-gcp-prod/instances/gitlab-db",
+            "server_ca_cert": [
+              {
+                "cert": "-----BEGIN CERTIFICATE-----\nMIIDcTCCAlmgAwIBAgIBADANBgkqhkiG9w0BAQsFADBwMS0wKwYDVQQuEyRmMTQy\nOTI2Ni1mZTkzLTQ5OTItYTc4OS0xODNhMzkyZDY4MmExHDAaBgNVBAMTE0Nsb3Vk\nIFNRTCBTZXJ2ZXIgQ0ExFDASBgNVBAoTC0dvb2dsZSwgSW5jMQswCQYDVQQGEwJV\nUzAeFw0yNjA3MDcwOTQ4MDRaFw0zNjA3MDQwOTQ5MDRaMHAxLTArBgNVBC4TJGYx\nNDI5MjY2LWZlOTMtNDk5Mi1hNzg5LTE4M2EzOTJkNjgyYTEcMBoGA1UEAxMTQ2xv\ndWQgU1FMIFNlcnZlciBDQTEUMBIGA1UEChMLR29vZ2xlLCBJbmMxCzAJBgNVBAYT\nAlVTMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArAwLxU3CdRF9E4q3\nBsqbNEKnp9yjqVhaQ2NCaheIepTZ5TO5vfyzZ61xbv04jacNXgxhAYxICWJHNXEE\nHIGTQgk6CDeQg78im+CIavtY5ojLVQUOAdYa6GtqTp1nB1XJB7nlGl/3FGkUfI2E\nNdBFErvfUYru15D0898wyLvlvSuEuCtlgOpXuRoluX/VKYNuRA60fbsV4H+Sk9v8\n3SepWXKMX2njAMDkNNnP37iJE0xM3qw5fS9m0Vg3a4yvvt1nnnmMCZeopMne3pJ7\nsx4gLI2HO4krTtQa38JZHevNikKI3WLzoCy+17egog5EWCS+w9QBw5SqFt4PKp9J\nraTjcwIDAQABoxYwFDASBgNVHRMBAf8ECDAGAQH/AgEAMA0GCSqGSIb3DQEBCwUA\nA4IBAQCeNDz4g2v1xaXCBZoTeZ5cwfk2S9xeHZfiI6jlOd/w0woDy71G/nAY7gME\nFitL4oSDQNKSY6Zeyh0kSwL8M/A+RPZAJqai4sLo66qtEZeyCNP6+PEJck/qIKTk\nyu35i7+w3hmJXiCFj/DggSteOe+TUjo+ajIcsjXaRYahOyU5c1IBQdAlrD2QMlYz\nUpKf9KJG7h6M/6FB5Q4+k7WAr1HHIU5lzSu+cvQWA8KP/hJFDrEzROJnnlgeu19g\nxQWIrtXiPMjI6K3MoSSjJTX1HqCXM2z9EsbLJ+TDsM/wm7bU1be/k5j34Sa71AFE\nBI/U8u1Z5vwj03I8JdiVHMUoonow\n-----END CERTIFICATE-----",
+                "common_name": "C=US,O=Google\\, Inc,CN=Cloud SQL Server CA,dnQualifier=f1429266-fe93-4992-a789-183a392d682a",
+                "create_time": "2026-07-07T09:48:04.391Z",
+                "expiration_time": "2036-07-04T09:49:04.391Z",
+                "sha1_fingerprint": "24b1847e72c364c5c49ca37d0a423b9a00d28b9c"
+              }
+            ],
+            "service_account_email_address": "p693910012476-6xhg2k@gcp-sa-cloud-sql.iam.gserviceaccount.com",
+            "settings": [
+              {
+                "activation_policy": "ALWAYS",
+                "active_directory_config": [],
+                "advanced_machine_features": [],
+                "availability_type": "ZONAL",
+                "backup_configuration": [
+                  {
+                    "backup_retention_settings": [
+                      {
+                        "retained_backups": 7,
+                        "retention_unit": "COUNT"
+                      }
+                    ],
+                    "binary_log_enabled": false,
+                    "enabled": true,
+                    "location": "",
+                    "point_in_time_recovery_enabled": true,
+                    "start_time": "03:00",
+                    "transaction_log_retention_days": 7
+                  }
+                ],
+                "collation": "",
+                "connection_pool_config": [],
+                "connector_enforcement": "NOT_REQUIRED",
+                "data_cache_config": [
+                  {
+                    "data_cache_enabled": false
+                  }
+                ],
+                "database_flags": [],
+                "deletion_protection_enabled": false,
+                "deny_maintenance_period": [],
+                "disk_autoresize": true,
+                "disk_autoresize_limit": 0,
+                "disk_size": 20,
+                "disk_type": "PD_SSD",
+                "edition": "ENTERPRISE",
+                "effective_availability_type": "ZONAL",
+                "enable_dataplex_integration": false,
+                "enable_google_ml_integration": false,
+                "insights_config": [],
+                "ip_configuration": [
+                  {
+                    "allocated_ip_range": "",
+                    "authorized_networks": [],
+                    "custom_subject_alternative_names": [],
+                    "enable_private_path_for_google_cloud_services": false,
+                    "ipv4_enabled": false,
+                    "private_network": "projects/gitlab-on-gcp-prod/global/networks/gitlab-vpc",
+                    "psc_config": [],
+                    "server_ca_mode": "GOOGLE_MANAGED_INTERNAL_CA",
+                    "server_ca_pool": "",
+                    "ssl_mode": "ALLOW_UNENCRYPTED_AND_ENCRYPTED"
+                  }
+                ],
+                "location_preference": [
+                  {
+                    "follow_gae_application": "",
+                    "secondary_zone": "",
+                    "zone": "europe-west1-b"
+                  }
+                ],
+                "maintenance_window": [],
+                "password_validation_policy": [],
+                "pricing_plan": "PER_USE",
+                "retain_backups_on_delete": false,
+                "sql_server_audit_config": [],
+                "tier": "db-custom-1-3840",
+                "time_zone": "",
+                "user_labels": {},
+                "version": 6
+              }
+            ],
+            "timeouts": null
+          },
+          "sensitive_attributes": [
+            [
+              {
+                "type": "get_attr",
+                "value": "server_ca_cert"
+              }
+            ],
+            [
+              {
+                "type": "get_attr",
+                "value": "root_password"
+              }
+            ]
+          ],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjo1NDAwMDAwMDAwMDAwLCJkZWxldGUiOjU0MDAwMDAwMDAwMDAsInVwZGF0ZSI6NTQwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "google_compute_global_address.private_ip_range",
+            "google_compute_network.vpc",
+            "google_service_networking_connection.private_vpc_connection"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_sql_user",
+      "name": "gitlab_user",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 1,
+          "attributes": {
+            "deletion_policy": null,
+            "host": "",
+            "id": "gitlab//gitlab-db",
+            "instance": "gitlab-db",
+            "name": "gitlab",
+            "password": "GitlabDbPass123!",
+            "password_policy": [],
+            "password_wo": null,
+            "password_wo_version": null,
+            "project": "gitlab-on-gcp-prod",
+            "sql_server_user_details": [],
+            "timeouts": null,
+            "type": ""
+          },
+          "sensitive_attributes": [
+            [
+              {
+                "type": "get_attr",
+                "value": "password"
+              }
+            ]
+          ],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjo2MDAwMDAwMDAwMDAsImRlbGV0ZSI6NjAwMDAwMDAwMDAwLCJ1cGRhdGUiOjYwMDAwMDAwMDAwMH0sInNjaGVtYV92ZXJzaW9uIjoiMSJ9",
+          "dependencies": [
+            "google_compute_global_address.private_ip_range",
+            "google_compute_network.vpc",
+            "google_service_networking_connection.private_vpc_connection",
+            "google_sql_database_instance.gitlab_db"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_storage_bucket",
+      "name": "gitlab_artifacts",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 3,
+          "attributes": {
+            "autoclass": [],
+            "cors": [],
+            "custom_placement_config": [],
+            "default_event_based_hold": false,
+            "effective_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "enable_object_retention": false,
+            "encryption": [],
+            "force_destroy": true,
+            "hierarchical_namespace": [
+              {
+                "enabled": false
+              }
+            ],
+            "id": "gitlab-artifacts-gitlab-on-gcp-prod",
+            "ip_filter": [],
+            "labels": {},
+            "lifecycle_rule": [],
+            "location": "EU",
+            "logging": [],
+            "name": "gitlab-artifacts-gitlab-on-gcp-prod",
+            "project": "gitlab-on-gcp-prod",
+            "project_number": 693910012476,
+            "public_access_prevention": "inherited",
+            "requester_pays": false,
+            "retention_policy": [],
+            "rpo": "DEFAULT",
+            "self_link": "https://www.googleapis.com/storage/v1/b/gitlab-artifacts-gitlab-on-gcp-prod",
+            "soft_delete_policy": [
+              {
+                "effective_time": "2026-07-08T13:18:33.593Z",
+                "retention_duration_seconds": 604800
+              }
+            ],
+            "storage_class": "STANDARD",
+            "terraform_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "time_created": "2026-07-08T13:18:33.593Z",
+            "timeouts": null,
+            "uniform_bucket_level_access": false,
+            "updated": "2026-07-08T13:18:33.593Z",
+            "url": "gs://gitlab-artifacts-gitlab-on-gcp-prod",
+            "versioning": [],
+            "website": []
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjo2MDAwMDAwMDAwMDAsInJlYWQiOjI0MDAwMDAwMDAwMCwidXBkYXRlIjoyNDAwMDAwMDAwMDB9LCJzY2hlbWFfdmVyc2lvbiI6IjMifQ=="
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_storage_bucket",
+      "name": "gitlab_backups",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 3,
+          "attributes": {
+            "autoclass": [],
+            "cors": [],
+            "custom_placement_config": [],
+            "default_event_based_hold": false,
+            "effective_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "enable_object_retention": false,
+            "encryption": [],
+            "force_destroy": true,
+            "hierarchical_namespace": [
+              {
+                "enabled": false
+              }
+            ],
+            "id": "gitlab-backups-gitlab-on-gcp-prod",
+            "ip_filter": [],
+            "labels": {},
+            "lifecycle_rule": [],
+            "location": "EU",
+            "logging": [],
+            "name": "gitlab-backups-gitlab-on-gcp-prod",
+            "project": "gitlab-on-gcp-prod",
+            "project_number": 693910012476,
+            "public_access_prevention": "inherited",
+            "requester_pays": false,
+            "retention_policy": [],
+            "rpo": "DEFAULT",
+            "self_link": "https://www.googleapis.com/storage/v1/b/gitlab-backups-gitlab-on-gcp-prod",
+            "soft_delete_policy": [
+              {
+                "effective_time": "2026-07-08T13:18:34.860Z",
+                "retention_duration_seconds": 604800
+              }
+            ],
+            "storage_class": "STANDARD",
+            "terraform_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "time_created": "2026-07-08T13:18:34.860Z",
+            "timeouts": null,
+            "uniform_bucket_level_access": false,
+            "updated": "2026-07-08T13:18:34.860Z",
+            "url": "gs://gitlab-backups-gitlab-on-gcp-prod",
+            "versioning": [],
+            "website": []
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjo2MDAwMDAwMDAwMDAsInJlYWQiOjI0MDAwMDAwMDAwMCwidXBkYXRlIjoyNDAwMDAwMDAwMDB9LCJzY2hlbWFfdmVyc2lvbiI6IjMifQ=="
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_storage_bucket",
+      "name": "gitlab_lfs",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 3,
+          "attributes": {
+            "autoclass": [],
+            "cors": [],
+            "custom_placement_config": [],
+            "default_event_based_hold": false,
+            "effective_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "enable_object_retention": false,
+            "encryption": [],
+            "force_destroy": true,
+            "hierarchical_namespace": [
+              {
+                "enabled": false
+              }
+            ],
+            "id": "gitlab-lfs-gitlab-on-gcp-prod",
+            "ip_filter": [],
+            "labels": {},
+            "lifecycle_rule": [],
+            "location": "EU",
+            "logging": [],
+            "name": "gitlab-lfs-gitlab-on-gcp-prod",
+            "project": "gitlab-on-gcp-prod",
+            "project_number": 693910012476,
+            "public_access_prevention": "inherited",
+            "requester_pays": false,
+            "retention_policy": [],
+            "rpo": "DEFAULT",
+            "self_link": "https://www.googleapis.com/storage/v1/b/gitlab-lfs-gitlab-on-gcp-prod",
+            "soft_delete_policy": [
+              {
+                "effective_time": "2026-07-08T13:18:33.610Z",
+                "retention_duration_seconds": 604800
+              }
+            ],
+            "storage_class": "STANDARD",
+            "terraform_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "time_created": "2026-07-08T13:18:33.610Z",
+            "timeouts": null,
+            "uniform_bucket_level_access": false,
+            "updated": "2026-07-08T13:18:33.610Z",
+            "url": "gs://gitlab-lfs-gitlab-on-gcp-prod",
+            "versioning": [],
+            "website": []
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjo2MDAwMDAwMDAwMDAsInJlYWQiOjI0MDAwMDAwMDAwMCwidXBkYXRlIjoyNDAwMDAwMDAwMDB9LCJzY2hlbWFfdmVyc2lvbiI6IjMifQ=="
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_storage_bucket",
+      "name": "gitlab_packages",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 3,
+          "attributes": {
+            "autoclass": [],
+            "cors": [],
+            "custom_placement_config": [],
+            "default_event_based_hold": false,
+            "effective_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "enable_object_retention": false,
+            "encryption": [],
+            "force_destroy": true,
+            "hierarchical_namespace": [
+              {
+                "enabled": false
+              }
+            ],
+            "id": "gitlab-packages-gitlab-on-gcp-prod",
+            "ip_filter": [],
+            "labels": {},
+            "lifecycle_rule": [],
+            "location": "EU",
+            "logging": [],
+            "name": "gitlab-packages-gitlab-on-gcp-prod",
+            "project": "gitlab-on-gcp-prod",
+            "project_number": 693910012476,
+            "public_access_prevention": "inherited",
+            "requester_pays": false,
+            "retention_policy": [],
+            "rpo": "DEFAULT",
+            "self_link": "https://www.googleapis.com/storage/v1/b/gitlab-packages-gitlab-on-gcp-prod",
+            "soft_delete_policy": [
+              {
+                "effective_time": "2026-07-08T13:18:34.630Z",
+                "retention_duration_seconds": 604800
+              }
+            ],
+            "storage_class": "STANDARD",
+            "terraform_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "time_created": "2026-07-08T13:18:34.630Z",
+            "timeouts": null,
+            "uniform_bucket_level_access": false,
+            "updated": "2026-07-08T13:18:34.630Z",
+            "url": "gs://gitlab-packages-gitlab-on-gcp-prod",
+            "versioning": [],
+            "website": []
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjo2MDAwMDAwMDAwMDAsInJlYWQiOjI0MDAwMDAwMDAwMCwidXBkYXRlIjoyNDAwMDAwMDAwMDB9LCJzY2hlbWFfdmVyc2lvbiI6IjMifQ=="
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_storage_bucket",
+      "name": "gitlab_registry",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 3,
+          "attributes": {
+            "autoclass": [],
+            "cors": [],
+            "custom_placement_config": [],
+            "default_event_based_hold": false,
+            "effective_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "enable_object_retention": false,
+            "encryption": [],
+            "force_destroy": true,
+            "hierarchical_namespace": [
+              {
+                "enabled": false
+              }
+            ],
+            "id": "gitlab-registry-gitlab-on-gcp-prod",
+            "ip_filter": [],
+            "labels": {},
+            "lifecycle_rule": [],
+            "location": "EU",
+            "logging": [],
+            "name": "gitlab-registry-gitlab-on-gcp-prod",
+            "project": "gitlab-on-gcp-prod",
+            "project_number": 693910012476,
+            "public_access_prevention": "inherited",
+            "requester_pays": false,
+            "retention_policy": [],
+            "rpo": "DEFAULT",
+            "self_link": "https://www.googleapis.com/storage/v1/b/gitlab-registry-gitlab-on-gcp-prod",
+            "soft_delete_policy": [
+              {
+                "effective_time": "2026-07-08T13:18:34.032Z",
+                "retention_duration_seconds": 604800
+              }
+            ],
+            "storage_class": "STANDARD",
+            "terraform_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "time_created": "2026-07-08T13:18:34.032Z",
+            "timeouts": null,
+            "uniform_bucket_level_access": false,
+            "updated": "2026-07-08T13:18:34.032Z",
+            "url": "gs://gitlab-registry-gitlab-on-gcp-prod",
+            "versioning": [],
+            "website": []
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjo2MDAwMDAwMDAwMDAsInJlYWQiOjI0MDAwMDAwMDAwMCwidXBkYXRlIjoyNDAwMDAwMDAwMDB9LCJzY2hlbWFfdmVyc2lvbiI6IjMifQ=="
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "google_storage_bucket",
+      "name": "gitlab_uploads",
+      "provider": "provider[\"registry.terraform.io/hashicorp/google\"]",
+      "instances": [
+        {
+          "schema_version": 3,
+          "attributes": {
+            "autoclass": [],
+            "cors": [],
+            "custom_placement_config": [],
+            "default_event_based_hold": false,
+            "effective_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "enable_object_retention": false,
+            "encryption": [],
+            "force_destroy": true,
+            "hierarchical_namespace": [
+              {
+                "enabled": false
+              }
+            ],
+            "id": "gitlab-uploads-gitlab-on-gcp-prod",
+            "ip_filter": [],
+            "labels": {},
+            "lifecycle_rule": [],
+            "location": "EU",
+            "logging": [],
+            "name": "gitlab-uploads-gitlab-on-gcp-prod",
+            "project": "gitlab-on-gcp-prod",
+            "project_number": 693910012476,
+            "public_access_prevention": "inherited",
+            "requester_pays": false,
+            "retention_policy": [],
+            "rpo": "DEFAULT",
+            "self_link": "https://www.googleapis.com/storage/v1/b/gitlab-uploads-gitlab-on-gcp-prod",
+            "soft_delete_policy": [
+              {
+                "effective_time": "2026-07-08T13:18:33.310Z",
+                "retention_duration_seconds": 604800
+              }
+            ],
+            "storage_class": "STANDARD",
+            "terraform_labels": {
+              "goog-terraform-provisioned": "true"
+            },
+            "time_created": "2026-07-08T13:18:33.310Z",
+            "timeouts": null,
+            "uniform_bucket_level_access": false,
+            "updated": "2026-07-08T13:18:33.310Z",
+            "url": "gs://gitlab-uploads-gitlab-on-gcp-prod",
+            "versioning": [],
+            "website": []
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjo2MDAwMDAwMDAwMDAsInJlYWQiOjI0MDAwMDAwMDAwMCwidXBkYXRlIjoyNDAwMDAwMDAwMDB9LCJzY2hlbWFfdmVyc2lvbiI6IjMifQ=="
+        }
+      ]
+    }
+  ],
+  "check_results": null
+}

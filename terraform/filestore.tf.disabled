@@ -1,0 +1,19 @@
+resource "google_filestore_instance" "gitlab_nfs" {
+  name     = "gitlab-nfs"
+  location = "europe-west1-b"
+  tier     = "BASIC_HDD"
+
+  file_shares {
+    capacity_gb = 1024
+    name        = "share1"
+  }
+
+  networks {
+    network = google_compute_network.vpc.name
+    modes   = ["MODE_IPV4"]
+  }
+}
+
+output "filestore_ip" {
+  value = google_filestore_instance.gitlab_nfs.networks[0].ip_addresses[0]
+}
